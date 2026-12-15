@@ -1,0 +1,205 @@
+file 9265 1796849878                                            
+version 2
+run Geocast-0-20261209-07:14:54-3679
+attr configname Geocast
+attr datetime 20261209-07:14:54
+attr experiment Geocast
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsf ""
+attr measurement ""
+attr network RSUExampleScenario
+attr processid 3679
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+param *.rsu[*].applType "\"org.car2x.veins.modules.application.geocast.GeocastApp\""
+param *.node[*].applType "\"org.car2x.veins.modules.application.geocast.GeocastApp\""
+param *.playgroundSizeX 9800m
+param *.playgroundSizeY 9200m
+param *.playgroundSizeZ 50m
+param *.annotations.draw true
+param *.obstacles.obstacles "xmldoc(\"config.xml\", \"//AnalogueModel[@type='SimpleObstacleShadowing']/obstacles\")"
+param *.manager.updateInterval 1s
+param *.manager.host "\"localhost\""
+param *.manager.port 9999
+param *.manager.autoShutdown true
+param *.manager.launchConfig "xmldoc(\"mandaguari.launchd.xml\")"
+param *.rsu[0].mobility.x 2401.49
+param *.rsu[0].mobility.y 5483.65
+param *.rsu[0].mobility.z 3
+param *.rsu[*].appl.isRSU true
+param *.rsu[*].appl.headerLength "80 bit"
+param *.rsu[*].appl.dataOnSch false
+param *.rsu[*].appl.dataUserPriority 5
+param *.rsu[*].nic.phy80211p.antennaOffsetZ "0 m"
+param *.rsu[*].appl.sendBeacons false
+param *.rsu[*].appl.sendInterval 60s
+param *.**.appl.nomeRota "\"Rota 0\""
+param *.connectionManager.sendDirect true
+param *.connectionManager.maxInterfDist 2600m
+param *.**.nic.mac1609_4.useServiceChannel false
+param *.rsu[*].nic.mac1609_4.txPower 20mW
+param *.node[*].nic.mac1609_4.txPower 6mW
+param *.**.nic.mac1609_4.bitrate 6Mbps
+param *.**.nic.phy80211p.minPowerLevel -110dBm
+param *.**.nic.phy80211p.useNoiseFloor true
+param *.**.nic.phy80211p.noiseFloor -98dBm
+param *.**.nic.phy80211p.decider "xmldoc(\"config.xml\")"
+param *.**.nic.phy80211p.analogueModels "xmldoc(\"config.xml\")"
+param *.**.nic.phy80211p.usePropagationDelay true
+param *.**.nic.phy80211p.antenna "xmldoc(\"antenna.xml\", \"/root/Antenna[@id='monopole']\")"
+param *.node[*].appl.isRSU false
+param *.node[*].appl.rsuX 2401.49
+param *.node[*].appl.rsuY 5483.65
+param *.node[*].appl.headerLength "80 bit"
+param *.node[*].appl.sendBeacons false
+param *.node[*].veinsmobilityType "\"TraCIMobility\""
+param *.node[*].veinsmobility.x -1
+param *.node[*].veinsmobility.y -1
+param *.node[*].veinsmobility.z 0
+param *.node[*].veinsmobility.setHostSpeed true
+
+vector 0 RSUExampleScenario.node[0].veinsmobility posx ETV
+vector 1 RSUExampleScenario.node[0].veinsmobility posy ETV
+vector 2 RSUExampleScenario.node[1].veinsmobility posx ETV
+vector 3 RSUExampleScenario.node[1].veinsmobility posy ETV
+vector 4 RSUExampleScenario.node[2].veinsmobility posx ETV
+vector 5 RSUExampleScenario.node[2].veinsmobility posy ETV
+vector 6 RSUExampleScenario.node[3].veinsmobility posx ETV
+vector 7 RSUExampleScenario.node[3].veinsmobility posy ETV
+vector 8 RSUExampleScenario.node[4].veinsmobility posx ETV
+vector 9 RSUExampleScenario.node[4].veinsmobility posy ETV
+vector 10 RSUExampleScenario.node[5].veinsmobility posx ETV
+vector 11 RSUExampleScenario.node[5].veinsmobility posy ETV
+vector 12 RSUExampleScenario.node[6].veinsmobility posx ETV
+vector 13 RSUExampleScenario.node[6].veinsmobility posy ETV
+vector 14 RSUExampleScenario.node[7].veinsmobility posx ETV
+vector 15 RSUExampleScenario.node[7].veinsmobility posy ETV
+vector 16 RSUExampleScenario.node[8].veinsmobility posx ETV
+vector 17 RSUExampleScenario.node[8].veinsmobility posy ETV
+vector 18 RSUExampleScenario.node[9].veinsmobility posx ETV
+vector 19 RSUExampleScenario.node[9].veinsmobility posy ETV
+vector 20 RSUExampleScenario.node[10].veinsmobility posx ETV
+vector 21 RSUExampleScenario.node[10].veinsmobility posy ETV
+vector 22 RSUExampleScenario.node[11].veinsmobility posx ETV
+vector 23 RSUExampleScenario.node[11].veinsmobility posy ETV
+vector 24 RSUExampleScenario.node[12].veinsmobility posx ETV
+vector 25 RSUExampleScenario.node[12].veinsmobility posy ETV
+vector 26 RSUExampleScenario.node[13].veinsmobility posx ETV
+vector 27 RSUExampleScenario.node[13].veinsmobility posy ETV
+vector 28 RSUExampleScenario.node[14].veinsmobility posx ETV
+vector 29 RSUExampleScenario.node[14].veinsmobility posy ETV
+vector 30 RSUExampleScenario.node[15].veinsmobility posx ETV
+vector 31 RSUExampleScenario.node[15].veinsmobility posy ETV
+vector 32 RSUExampleScenario.node[16].veinsmobility posx ETV
+vector 33 RSUExampleScenario.node[16].veinsmobility posy ETV
+vector 34 RSUExampleScenario.node[17].veinsmobility posx ETV
+vector 35 RSUExampleScenario.node[17].veinsmobility posy ETV
+vector 36 RSUExampleScenario.node[18].veinsmobility posx ETV
+vector 37 RSUExampleScenario.node[18].veinsmobility posy ETV
+vector 38 RSUExampleScenario.node[19].veinsmobility posx ETV
+vector 39 RSUExampleScenario.node[19].veinsmobility posy ETV
+vector 40 RSUExampleScenario.node[20].veinsmobility posx ETV
+vector 41 RSUExampleScenario.node[20].veinsmobility posy ETV
+vector 42 RSUExampleScenario.node[21].veinsmobility posx ETV
+vector 43 RSUExampleScenario.node[21].veinsmobility posy ETV
+vector 44 RSUExampleScenario.node[22].veinsmobility posx ETV
+vector 45 RSUExampleScenario.node[22].veinsmobility posy ETV
+vector 46 RSUExampleScenario.node[23].veinsmobility posx ETV
+vector 47 RSUExampleScenario.node[23].veinsmobility posy ETV
+vector 48 RSUExampleScenario.node[0].veinsmobility speed ETV
+vector 49 RSUExampleScenario.node[1].veinsmobility speed ETV
+vector 50 RSUExampleScenario.node[2].veinsmobility speed ETV
+vector 51 RSUExampleScenario.node[3].veinsmobility speed ETV
+vector 52 RSUExampleScenario.node[4].veinsmobility speed ETV
+vector 53 RSUExampleScenario.node[5].veinsmobility speed ETV
+vector 54 RSUExampleScenario.node[6].veinsmobility speed ETV
+vector 55 RSUExampleScenario.node[7].veinsmobility speed ETV
+vector 56 RSUExampleScenario.node[8].veinsmobility speed ETV
+vector 57 RSUExampleScenario.node[9].veinsmobility speed ETV
+vector 58 RSUExampleScenario.node[10].veinsmobility speed ETV
+vector 59 RSUExampleScenario.node[11].veinsmobility speed ETV
+vector 60 RSUExampleScenario.node[12].veinsmobility speed ETV
+vector 61 RSUExampleScenario.node[13].veinsmobility speed ETV
+vector 62 RSUExampleScenario.node[14].veinsmobility speed ETV
+vector 63 RSUExampleScenario.node[15].veinsmobility speed ETV
+vector 64 RSUExampleScenario.node[16].veinsmobility speed ETV
+vector 65 RSUExampleScenario.node[17].veinsmobility speed ETV
+vector 66 RSUExampleScenario.node[18].veinsmobility speed ETV
+vector 67 RSUExampleScenario.node[19].veinsmobility speed ETV
+vector 68 RSUExampleScenario.node[20].veinsmobility speed ETV
+vector 69 RSUExampleScenario.node[21].veinsmobility speed ETV
+0	6675 44 2 3 1 2 2 3317.5924879449 3321.6526358695 6639.2451238144 22039796.149447
+1	6719 44 2 3 1 2 2 5471.2878277895 5479.5296411736 10950.817468963 59960235.583017
+2	6763 44 2 3 1 2 2 1705.6521714523 1711.5942956281 3417.2464670804 5838804.3628067
+3	6807 43 2 3 1 2 2 6441.294223864 6445.5488916241 12886.843115488 83035371.7927
+4	6850 44 2 3 1 2 2 3079.3792283312 3079.9438602016 6159.3230885327 18968630.613871
+5	6894 43 2 3 1 2 2 5156.2671938283 5170.344760306 10326.611954134 53319556.314574
+6	6937 44 2 3 1 2 2 1769.2423383037 1775.8057249429 3545.0480632465 6283704.4243861
+7	6981 44 2 3 1 2 2 6281.4468110568 6295.4524594552 12576.899270512 79089295.709397
+8	7025 44 2 3 1 2 2 4537.9858423693 4549.6423101013 9087.6281524707 41292560.655409
+9	7069 44 2 3 1 2 2 6629.0614158331 6634.9389561441 13264.000371977 87966870.206645
+10	7113 46 2 3 1 2 2 2803.8464135261 2809.4112497746 5613.2576633008 15754346.281004
+11	7159 46 2 3 1 2 2 5771.8899805547 5783.5034531011 11555.393433656 66763626.13966
+12	7205 46 2 3 1 2 2 1769.2029526907 1781.8400693602 3551.0430220508 6305033.1205869
+13	7251 46 2 3 1 2 2 6560.6250347911 6564.9349156305 13125.559950422 86140171.293593
+14	7297 46 2 3 1 2 2 4392.2087632971 4404.9218127377 8797.1305760348 38694833.996716
+15	7343 45 2 3 1 2 2 6028.188251517 6034.8676512622 12063.055902779 72758681.163978
+16	7388 45 2 3 1 2 2 1430.0199873036 1434.550813906 2864.5708012097 4102893.2017663
+17	7433 46 2 3 1 2 2 5576.6042636316 5590.2782983176 11166.882561949 62349726.565795
+18	7479 46 2 3 1 2 2 3949.6326580962 3954.0210535755 7903.6537116717 31233880.626018
+19	7525 46 2 3 1 2 2 7029.9566810048 7031.2975724177 14061.254253423 98859436.488692
+20	7571 46 2 3 1 2 2 4033.7333055909 4042.6903633143 8076.4236689052 32614349.754268
+21	7617 46 2 3 1 2 2 6086.4446007307 6090.8840847293 12177.32868546 74143676.811372
+22	7663 46 2 3 1 2 2 1894.9170606092 1907.9405156853 3802.8575762946 7230947.6779815
+23	7709 46 2 3 1 2 2 6499.4430707848 6505.2574207152 13004.7004915 84561134.340143
+24	7755 46 2 3 1 2 2 1881.7623789754 1887.8335018261 3769.5958808015 7104944.9815442
+25	7801 46 2 3 1 2 2 4514.7081796736 4521.6926054796 9036.4007851531 40828293.96606
+26	7847 44 2 3 1 2 2 1993.35511465 2005.2089572737 3998.5640719238 7994327.5754323
+27	7891 46 2 3 1 2 2 4058.0374123117 4063.2489676169 8121.2863799286 32977659.812561
+28	7937 46 2 3 1 2 2 2220.8128906665 2236.9952011971 4457.8080918636 9936157.4255292
+29	7983 45 2 3 1 2 2 5654.6768040398 5657.138310298 11311.815114338 63978583.619987
+30	8028 46 2 3 1 2 2 1237.7348112582 1247.5630730844 2485.2978843427 3088401.0843244
+31	8074 46 2 3 1 2 2 6815.3559291362 6822.6370594408 13637.992988577 92997452.885667
+32	8120 46 2 3 1 2 2 1615.6932426574 1617.3983083311 3233.0915509886 5226441.9421613
+33	8166 46 2 3 1 2 2 5853.8804935271 5856.4140533218 11710.294546849 68565502.396442
+34	8212 46 2 3 1 2 2 3077.6434389766 3089.0891834299 6166.7326224065 19014361.120659
+35	8258 46 2 3 1 2 2 4546.8872509617 4551.1127998311 9098.0000507929 41386811.389745
+36	8304 45 2 3 1 2 2 5084.0553608977 5098.910176237 10182.965537135 51846503.898006
+37	8349 46 2 3 1 2 2 5880.1518440646 5886.0690014963 11766.220845561 69221993.999632
+38	8395 45 2 3 1 2 2 5370.4203401539 5382.538160686 10752.95850084 57813131.68118
+39	8440 46 2 3 1 2 2 5994.3649363232 5999.2213859365 11993.58632226 71923068.227299
+40	8486 45 2 3 1 2 2 1650.5957419282 1667.370518056 3317.9662599842 5504590.7477538
+41	8531 46 2 3 1 2 2 4485.9650780286 4488.2580957634 8974.223173792 40268343.415478
+42	8577 45 2 3 1 2 2 1693.6755048877 1696.214320653 3389.8898255407 5745679.737445
+43	8622 46 2 3 1 2 2 5770.7308916518 5785.1024254182 11555.83331707 66768745.096444
+44	8668 23 3 3 2 2 1 2623.2702148147 2623.2702148147 2623.2702148147 6881546.6199338
+45	8691 23 3 3 2 2 1 5929.8904271562 5929.8904271562 5929.8904271562 35163600.478079
+46	8714 23 3 3 2 2 1 3136.1009977689 3136.1009977689 3136.1009977689 9835129.4682071
+47	8737 23 3 3 2 2 1 4635.0996308735 4635.0996308735 4635.0996308735 21484148.588123
+48	8760 23 3 3 2 2 1 7.1693017289619 7.1693017289619 7.1693017289619 51.398887280897
+49	8783 22 3 3 2 2 1 7.427676541804 7.427676541804 7.427676541804 55.170378809665
+50	8805 23 3 3 2 2 1 12.079415225219 12.079415225219 12.079415225219 145.91227218325
+51	8828 22 3 3 2 2 1 14.82414912675 14.82414912675 14.82414912675 219.75539733213
+52	8850 23 3 3 2 2 1 13.057818538192 13.057818538192 13.057818538192 170.50662497636
+53	8873 23 3 3 2 2 1 12.849538844845 12.849538844845 12.849538844845 165.11064852519
+54	8896 23 3 3 2 2 1 12.257100797783 12.257100797783 12.257100797783 150.23651996701
+55	8919 23 3 3 2 2 1 14.391597093264 14.391597093264 14.391597093264 207.11806689485
+56	8942 23 3 3 2 2 1 14.419958613008 14.419958613008 14.419958613008 207.93520640087
+57	8965 23 3 3 2 2 1 3.7467509083338 3.7467509083338 3.7467509083338 14.0381423691
+58	8988 23 3 3 2 2 1 9.9530319096892 9.9530319096892 9.9530319096892 99.062844195292
+59	9011 23 3 3 2 2 1 12.488504090709 12.488504090709 12.488504090709 155.96273442365
+60	9034 23 3 3 2 2 1 10.176519712982 10.176519712982 10.176519712982 103.56155346871
+61	9057 23 3 3 2 2 1 12.950761180341 12.950761180341 12.950761180341 167.72221515024
+62	9080 23 3 3 2 2 1 16.407732098806 16.407732098806 16.407732098806 269.2136726262
+63	9103 23 3 3 2 2 1 12.183036528376 12.183036528376 12.183036528376 148.42637905173
+64	9126 23 3 3 2 2 1 3.6324680347449 3.6324680347449 3.6324680347449 13.194824023444
+65	9149 23 3 3 2 2 1 12.178277951226 12.178277951226 12.178277951226 148.31045385731
+66	9172 23 3 3 2 2 1 16.035548056264 16.035548056264 16.035548056264 257.13880146476
+67	9195 23 3 3 2 2 1 13.009773093856 13.009773093856 13.009773093856 169.25419595362
+68	9218 23 3 3 2 2 1 16.873187731568 16.873187731568 16.873187731568 284.70446422474
+69	9241 23 3 3 2 2 1 14.628799944738 14.628799944738 14.628799944738 214.00178782315
+

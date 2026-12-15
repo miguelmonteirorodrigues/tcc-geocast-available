@@ -1,0 +1,1145 @@
+file 19329182 1794010134                                        
+version 2
+run Baseline-0-20261106-21:08:01-18444
+attr configname Baseline
+attr datetime 20261106-21:08:01
+attr experiment Baseline
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsf ""
+attr measurement ""
+attr network RSUExampleScenario
+attr processid 18444
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 1
+param *.rsu[*].applType "\"org.car2x.veins.modules.application.baseline.BaselineApp\""
+param *.node[*].applType "\"org.car2x.veins.modules.application.baseline.BaselineApp\""
+param *.playgroundSizeX 9800m
+param *.playgroundSizeY 9200m
+param *.playgroundSizeZ 50m
+param *.annotations.draw true
+param *.obstacles.obstacles "xmldoc(\"config.xml\", \"//AnalogueModel[@type='SimpleObstacleShadowing']/obstacles\")"
+param *.manager.updateInterval 1s
+param *.manager.host "\"localhost\""
+param *.manager.port 9999
+param *.manager.autoShutdown true
+param *.manager.launchConfig "xmldoc(\"mandaguari.launchd.xml\")"
+param *.rsu[0].mobility.x 2401.49
+param *.rsu[0].mobility.y 5483.65
+param *.rsu[0].mobility.z 3
+param *.rsu[*].appl.isRSU true
+param *.rsu[*].appl.headerLength "80 bit"
+param *.rsu[*].appl.dataOnSch false
+param *.rsu[*].appl.dataUserPriority 5
+param *.rsu[*].nic.phy80211p.antennaOffsetZ "0 m"
+param *.rsu[*].appl.sendBeacons false
+param *.rsu[*].appl.sendInterval 30s
+param *.**.appl.nomeRota "\"Rota 0\""
+param *.connectionManager.sendDirect true
+param *.connectionManager.maxInterfDist 2600m
+param *.**.nic.mac1609_4.useServiceChannel false
+param *.rsu[*].nic.mac1609_4.txPower 20mW
+param *.node[*].nic.mac1609_4.txPower 6mW
+param *.**.nic.mac1609_4.bitrate 6Mbps
+param *.**.nic.phy80211p.minPowerLevel -110dBm
+param *.**.nic.phy80211p.useNoiseFloor true
+param *.**.nic.phy80211p.noiseFloor -98dBm
+param *.**.nic.phy80211p.decider "xmldoc(\"config.xml\")"
+param *.**.nic.phy80211p.analogueModels "xmldoc(\"config.xml\")"
+param *.**.nic.phy80211p.usePropagationDelay true
+param *.**.nic.phy80211p.antenna "xmldoc(\"antenna.xml\", \"/root/Antenna[@id='monopole']\")"
+param *.node[*].appl.isRSU false
+param *.node[*].appl.rsuX 2401.49
+param *.node[*].appl.rsuY 5483.65
+param *.node[*].appl.headerLength "80 bit"
+param *.node[*].appl.sendBeacons false
+param *.node[*].veinsmobilityType "\"TraCIMobility\""
+param *.node[*].veinsmobility.x -1
+param *.node[*].veinsmobility.y -1
+param *.node[*].veinsmobility.z 0
+param *.node[*].veinsmobility.setHostSpeed true
+
+vector 0 RSUExampleScenario.node[0].veinsmobility posx ETV
+vector 1 RSUExampleScenario.node[0].veinsmobility posy ETV
+vector 2 RSUExampleScenario.node[1].veinsmobility posx ETV
+vector 3 RSUExampleScenario.node[1].veinsmobility posy ETV
+vector 4 RSUExampleScenario.node[2].veinsmobility posx ETV
+vector 5 RSUExampleScenario.node[2].veinsmobility posy ETV
+vector 6 RSUExampleScenario.node[3].veinsmobility posx ETV
+vector 7 RSUExampleScenario.node[3].veinsmobility posy ETV
+vector 8 RSUExampleScenario.node[4].veinsmobility posx ETV
+vector 9 RSUExampleScenario.node[4].veinsmobility posy ETV
+vector 10 RSUExampleScenario.node[5].veinsmobility posx ETV
+vector 11 RSUExampleScenario.node[5].veinsmobility posy ETV
+vector 12 RSUExampleScenario.node[6].veinsmobility posx ETV
+vector 13 RSUExampleScenario.node[6].veinsmobility posy ETV
+vector 14 RSUExampleScenario.node[7].veinsmobility posx ETV
+vector 15 RSUExampleScenario.node[7].veinsmobility posy ETV
+vector 16 RSUExampleScenario.node[8].veinsmobility posx ETV
+vector 17 RSUExampleScenario.node[8].veinsmobility posy ETV
+vector 18 RSUExampleScenario.node[9].veinsmobility posx ETV
+vector 19 RSUExampleScenario.node[9].veinsmobility posy ETV
+vector 20 RSUExampleScenario.node[10].veinsmobility posx ETV
+vector 21 RSUExampleScenario.node[10].veinsmobility posy ETV
+vector 22 RSUExampleScenario.node[11].veinsmobility posx ETV
+vector 23 RSUExampleScenario.node[11].veinsmobility posy ETV
+vector 24 RSUExampleScenario.node[12].veinsmobility posx ETV
+vector 25 RSUExampleScenario.node[12].veinsmobility posy ETV
+vector 26 RSUExampleScenario.node[13].veinsmobility posx ETV
+vector 27 RSUExampleScenario.node[13].veinsmobility posy ETV
+vector 28 RSUExampleScenario.node[14].veinsmobility posx ETV
+vector 29 RSUExampleScenario.node[14].veinsmobility posy ETV
+vector 30 RSUExampleScenario.node[15].veinsmobility posx ETV
+vector 31 RSUExampleScenario.node[15].veinsmobility posy ETV
+vector 32 RSUExampleScenario.node[16].veinsmobility posx ETV
+vector 33 RSUExampleScenario.node[16].veinsmobility posy ETV
+vector 34 RSUExampleScenario.node[17].veinsmobility posx ETV
+vector 35 RSUExampleScenario.node[17].veinsmobility posy ETV
+vector 36 RSUExampleScenario.node[18].veinsmobility posx ETV
+vector 37 RSUExampleScenario.node[18].veinsmobility posy ETV
+vector 38 RSUExampleScenario.node[19].veinsmobility posx ETV
+vector 39 RSUExampleScenario.node[19].veinsmobility posy ETV
+vector 40 RSUExampleScenario.node[20].veinsmobility posx ETV
+vector 41 RSUExampleScenario.node[20].veinsmobility posy ETV
+vector 42 RSUExampleScenario.node[21].veinsmobility posx ETV
+vector 43 RSUExampleScenario.node[21].veinsmobility posy ETV
+vector 44 RSUExampleScenario.node[22].veinsmobility posx ETV
+vector 45 RSUExampleScenario.node[22].veinsmobility posy ETV
+vector 46 RSUExampleScenario.node[23].veinsmobility posx ETV
+vector 47 RSUExampleScenario.node[23].veinsmobility posy ETV
+vector 48 RSUExampleScenario.node[24].veinsmobility posx ETV
+vector 49 RSUExampleScenario.node[24].veinsmobility posy ETV
+vector 50 RSUExampleScenario.node[25].veinsmobility posx ETV
+vector 51 RSUExampleScenario.node[25].veinsmobility posy ETV
+vector 52 RSUExampleScenario.node[26].veinsmobility posx ETV
+vector 53 RSUExampleScenario.node[26].veinsmobility posy ETV
+vector 54 RSUExampleScenario.node[27].veinsmobility posx ETV
+vector 55 RSUExampleScenario.node[27].veinsmobility posy ETV
+vector 56 RSUExampleScenario.node[28].veinsmobility posx ETV
+vector 57 RSUExampleScenario.node[28].veinsmobility posy ETV
+vector 58 RSUExampleScenario.node[29].veinsmobility posx ETV
+vector 59 RSUExampleScenario.node[29].veinsmobility posy ETV
+vector 60 RSUExampleScenario.node[30].veinsmobility posx ETV
+vector 61 RSUExampleScenario.node[30].veinsmobility posy ETV
+vector 62 RSUExampleScenario.node[31].veinsmobility posx ETV
+vector 63 RSUExampleScenario.node[31].veinsmobility posy ETV
+vector 64 RSUExampleScenario.node[32].veinsmobility posx ETV
+vector 65 RSUExampleScenario.node[32].veinsmobility posy ETV
+vector 66 RSUExampleScenario.node[33].veinsmobility posx ETV
+vector 67 RSUExampleScenario.node[33].veinsmobility posy ETV
+vector 68 RSUExampleScenario.node[34].veinsmobility posx ETV
+vector 69 RSUExampleScenario.node[34].veinsmobility posy ETV
+vector 70 RSUExampleScenario.node[35].veinsmobility posx ETV
+vector 71 RSUExampleScenario.node[35].veinsmobility posy ETV
+vector 72 RSUExampleScenario.node[36].veinsmobility posx ETV
+vector 73 RSUExampleScenario.node[36].veinsmobility posy ETV
+vector 74 RSUExampleScenario.node[37].veinsmobility posx ETV
+vector 75 RSUExampleScenario.node[37].veinsmobility posy ETV
+vector 76 RSUExampleScenario.node[38].veinsmobility posx ETV
+vector 77 RSUExampleScenario.node[38].veinsmobility posy ETV
+vector 78 RSUExampleScenario.node[39].veinsmobility posx ETV
+vector 79 RSUExampleScenario.node[39].veinsmobility posy ETV
+vector 80 RSUExampleScenario.node[40].veinsmobility posx ETV
+vector 81 RSUExampleScenario.node[40].veinsmobility posy ETV
+vector 82 RSUExampleScenario.node[41].veinsmobility posx ETV
+vector 83 RSUExampleScenario.node[41].veinsmobility posy ETV
+vector 84 RSUExampleScenario.node[42].veinsmobility posx ETV
+vector 85 RSUExampleScenario.node[42].veinsmobility posy ETV
+vector 86 RSUExampleScenario.node[43].veinsmobility posx ETV
+vector 87 RSUExampleScenario.node[43].veinsmobility posy ETV
+vector 88 RSUExampleScenario.node[44].veinsmobility posx ETV
+vector 89 RSUExampleScenario.node[44].veinsmobility posy ETV
+vector 90 RSUExampleScenario.node[45].veinsmobility posx ETV
+vector 91 RSUExampleScenario.node[45].veinsmobility posy ETV
+vector 92 RSUExampleScenario.node[46].veinsmobility posx ETV
+vector 93 RSUExampleScenario.node[46].veinsmobility posy ETV
+vector 94 RSUExampleScenario.node[47].veinsmobility posx ETV
+vector 95 RSUExampleScenario.node[47].veinsmobility posy ETV
+vector 96 RSUExampleScenario.node[48].veinsmobility posx ETV
+vector 97 RSUExampleScenario.node[48].veinsmobility posy ETV
+vector 98 RSUExampleScenario.node[49].veinsmobility posx ETV
+vector 99 RSUExampleScenario.node[49].veinsmobility posy ETV
+vector 100 RSUExampleScenario.node[50].veinsmobility posx ETV
+vector 101 RSUExampleScenario.node[50].veinsmobility posy ETV
+vector 102 RSUExampleScenario.node[51].veinsmobility posx ETV
+vector 103 RSUExampleScenario.node[51].veinsmobility posy ETV
+vector 104 RSUExampleScenario.node[52].veinsmobility posx ETV
+vector 105 RSUExampleScenario.node[52].veinsmobility posy ETV
+vector 106 RSUExampleScenario.node[53].veinsmobility posx ETV
+vector 107 RSUExampleScenario.node[53].veinsmobility posy ETV
+vector 108 RSUExampleScenario.node[54].veinsmobility posx ETV
+vector 109 RSUExampleScenario.node[54].veinsmobility posy ETV
+vector 110 RSUExampleScenario.node[55].veinsmobility posx ETV
+vector 111 RSUExampleScenario.node[55].veinsmobility posy ETV
+vector 112 RSUExampleScenario.node[56].veinsmobility posx ETV
+vector 113 RSUExampleScenario.node[56].veinsmobility posy ETV
+vector 114 RSUExampleScenario.node[57].veinsmobility posx ETV
+vector 115 RSUExampleScenario.node[57].veinsmobility posy ETV
+vector 116 RSUExampleScenario.node[58].veinsmobility posx ETV
+vector 117 RSUExampleScenario.node[58].veinsmobility posy ETV
+vector 118 RSUExampleScenario.node[59].veinsmobility posx ETV
+vector 119 RSUExampleScenario.node[59].veinsmobility posy ETV
+vector 120 RSUExampleScenario.node[60].veinsmobility posx ETV
+vector 121 RSUExampleScenario.node[60].veinsmobility posy ETV
+vector 122 RSUExampleScenario.node[61].veinsmobility posx ETV
+vector 123 RSUExampleScenario.node[61].veinsmobility posy ETV
+vector 124 RSUExampleScenario.node[62].veinsmobility posx ETV
+vector 125 RSUExampleScenario.node[62].veinsmobility posy ETV
+vector 126 RSUExampleScenario.node[63].veinsmobility posx ETV
+vector 127 RSUExampleScenario.node[63].veinsmobility posy ETV
+vector 128 RSUExampleScenario.node[64].veinsmobility posx ETV
+vector 129 RSUExampleScenario.node[64].veinsmobility posy ETV
+vector 130 RSUExampleScenario.node[65].veinsmobility posx ETV
+vector 131 RSUExampleScenario.node[65].veinsmobility posy ETV
+vector 132 RSUExampleScenario.node[66].veinsmobility posx ETV
+vector 133 RSUExampleScenario.node[66].veinsmobility posy ETV
+vector 134 RSUExampleScenario.node[67].veinsmobility posx ETV
+vector 135 RSUExampleScenario.node[67].veinsmobility posy ETV
+vector 136 RSUExampleScenario.node[68].veinsmobility posx ETV
+vector 137 RSUExampleScenario.node[68].veinsmobility posy ETV
+vector 138 RSUExampleScenario.node[69].veinsmobility posx ETV
+vector 139 RSUExampleScenario.node[69].veinsmobility posy ETV
+vector 140 RSUExampleScenario.node[70].veinsmobility posx ETV
+vector 141 RSUExampleScenario.node[70].veinsmobility posy ETV
+vector 142 RSUExampleScenario.node[71].veinsmobility posx ETV
+vector 143 RSUExampleScenario.node[71].veinsmobility posy ETV
+vector 144 RSUExampleScenario.node[0].veinsmobility speed ETV
+vector 145 RSUExampleScenario.node[1].veinsmobility speed ETV
+vector 146 RSUExampleScenario.node[2].veinsmobility speed ETV
+vector 147 RSUExampleScenario.node[3].veinsmobility speed ETV
+vector 148 RSUExampleScenario.node[4].veinsmobility speed ETV
+vector 149 RSUExampleScenario.node[5].veinsmobility speed ETV
+vector 150 RSUExampleScenario.node[6].veinsmobility speed ETV
+vector 151 RSUExampleScenario.node[7].veinsmobility speed ETV
+vector 152 RSUExampleScenario.node[8].veinsmobility speed ETV
+vector 153 RSUExampleScenario.node[9].veinsmobility speed ETV
+vector 154 RSUExampleScenario.node[10].veinsmobility speed ETV
+vector 155 RSUExampleScenario.node[11].veinsmobility speed ETV
+vector 156 RSUExampleScenario.node[12].veinsmobility speed ETV
+vector 157 RSUExampleScenario.node[13].veinsmobility speed ETV
+vector 158 RSUExampleScenario.node[14].veinsmobility speed ETV
+vector 159 RSUExampleScenario.node[15].veinsmobility speed ETV
+vector 160 RSUExampleScenario.node[16].veinsmobility speed ETV
+vector 161 RSUExampleScenario.node[17].veinsmobility speed ETV
+vector 162 RSUExampleScenario.node[18].veinsmobility speed ETV
+vector 163 RSUExampleScenario.node[19].veinsmobility speed ETV
+vector 164 RSUExampleScenario.node[20].veinsmobility speed ETV
+vector 165 RSUExampleScenario.node[21].veinsmobility speed ETV
+vector 166 RSUExampleScenario.node[22].veinsmobility speed ETV
+vector 167 RSUExampleScenario.node[23].veinsmobility speed ETV
+vector 168 RSUExampleScenario.node[24].veinsmobility speed ETV
+vector 169 RSUExampleScenario.node[25].veinsmobility speed ETV
+vector 170 RSUExampleScenario.node[26].veinsmobility speed ETV
+vector 171 RSUExampleScenario.node[27].veinsmobility speed ETV
+vector 172 RSUExampleScenario.node[28].veinsmobility speed ETV
+vector 173 RSUExampleScenario.node[29].veinsmobility speed ETV
+vector 174 RSUExampleScenario.node[30].veinsmobility speed ETV
+vector 175 RSUExampleScenario.node[31].veinsmobility speed ETV
+vector 176 RSUExampleScenario.node[32].veinsmobility speed ETV
+vector 177 RSUExampleScenario.node[33].veinsmobility speed ETV
+vector 178 RSUExampleScenario.node[34].veinsmobility speed ETV
+vector 179 RSUExampleScenario.node[35].veinsmobility speed ETV
+vector 180 RSUExampleScenario.node[36].veinsmobility speed ETV
+vector 181 RSUExampleScenario.node[37].veinsmobility speed ETV
+vector 182 RSUExampleScenario.node[38].veinsmobility speed ETV
+vector 183 RSUExampleScenario.node[39].veinsmobility speed ETV
+vector 184 RSUExampleScenario.node[40].veinsmobility speed ETV
+vector 185 RSUExampleScenario.node[41].veinsmobility speed ETV
+vector 186 RSUExampleScenario.node[42].veinsmobility speed ETV
+vector 187 RSUExampleScenario.node[43].veinsmobility speed ETV
+vector 188 RSUExampleScenario.node[44].veinsmobility speed ETV
+vector 189 RSUExampleScenario.node[45].veinsmobility speed ETV
+vector 190 RSUExampleScenario.node[46].veinsmobility speed ETV
+vector 191 RSUExampleScenario.node[47].veinsmobility speed ETV
+vector 192 RSUExampleScenario.node[48].veinsmobility speed ETV
+vector 193 RSUExampleScenario.node[49].veinsmobility speed ETV
+vector 194 RSUExampleScenario.node[50].veinsmobility speed ETV
+vector 195 RSUExampleScenario.node[51].veinsmobility speed ETV
+vector 196 RSUExampleScenario.node[52].veinsmobility speed ETV
+vector 197 RSUExampleScenario.node[53].veinsmobility speed ETV
+vector 198 RSUExampleScenario.node[54].veinsmobility speed ETV
+vector 199 RSUExampleScenario.node[55].veinsmobility speed ETV
+vector 200 RSUExampleScenario.node[56].veinsmobility speed ETV
+vector 201 RSUExampleScenario.node[57].veinsmobility speed ETV
+vector 202 RSUExampleScenario.node[58].veinsmobility speed ETV
+vector 203 RSUExampleScenario.node[59].veinsmobility speed ETV
+vector 204 RSUExampleScenario.node[60].veinsmobility speed ETV
+vector 205 RSUExampleScenario.node[61].veinsmobility speed ETV
+vector 206 RSUExampleScenario.node[62].veinsmobility speed ETV
+vector 207 RSUExampleScenario.node[63].veinsmobility speed ETV
+vector 208 RSUExampleScenario.node[64].veinsmobility speed ETV
+vector 209 RSUExampleScenario.node[0].veinsmobility acceleration ETV
+vector 210 RSUExampleScenario.node[0].veinsmobility co2emission ETV
+vector 211 RSUExampleScenario.node[1].veinsmobility acceleration ETV
+vector 212 RSUExampleScenario.node[1].veinsmobility co2emission ETV
+vector 213 RSUExampleScenario.node[2].veinsmobility acceleration ETV
+vector 214 RSUExampleScenario.node[2].veinsmobility co2emission ETV
+vector 215 RSUExampleScenario.node[3].veinsmobility acceleration ETV
+vector 216 RSUExampleScenario.node[3].veinsmobility co2emission ETV
+vector 217 RSUExampleScenario.node[4].veinsmobility acceleration ETV
+vector 218 RSUExampleScenario.node[4].veinsmobility co2emission ETV
+vector 219 RSUExampleScenario.node[5].veinsmobility acceleration ETV
+vector 220 RSUExampleScenario.node[5].veinsmobility co2emission ETV
+vector 221 RSUExampleScenario.node[6].veinsmobility acceleration ETV
+vector 222 RSUExampleScenario.node[6].veinsmobility co2emission ETV
+vector 223 RSUExampleScenario.node[7].veinsmobility acceleration ETV
+vector 224 RSUExampleScenario.node[7].veinsmobility co2emission ETV
+vector 225 RSUExampleScenario.node[8].veinsmobility acceleration ETV
+vector 226 RSUExampleScenario.node[8].veinsmobility co2emission ETV
+vector 227 RSUExampleScenario.node[9].veinsmobility acceleration ETV
+vector 228 RSUExampleScenario.node[9].veinsmobility co2emission ETV
+vector 229 RSUExampleScenario.node[10].veinsmobility acceleration ETV
+vector 230 RSUExampleScenario.node[10].veinsmobility co2emission ETV
+vector 231 RSUExampleScenario.node[11].veinsmobility acceleration ETV
+vector 232 RSUExampleScenario.node[11].veinsmobility co2emission ETV
+vector 233 RSUExampleScenario.node[12].veinsmobility acceleration ETV
+vector 234 RSUExampleScenario.node[12].veinsmobility co2emission ETV
+vector 235 RSUExampleScenario.node[13].veinsmobility acceleration ETV
+vector 236 RSUExampleScenario.node[13].veinsmobility co2emission ETV
+vector 237 RSUExampleScenario.node[14].veinsmobility acceleration ETV
+vector 238 RSUExampleScenario.node[14].veinsmobility co2emission ETV
+vector 239 RSUExampleScenario.node[15].veinsmobility acceleration ETV
+vector 240 RSUExampleScenario.node[15].veinsmobility co2emission ETV
+vector 241 RSUExampleScenario.node[16].veinsmobility acceleration ETV
+vector 242 RSUExampleScenario.node[16].veinsmobility co2emission ETV
+vector 243 RSUExampleScenario.node[17].veinsmobility acceleration ETV
+vector 244 RSUExampleScenario.node[17].veinsmobility co2emission ETV
+vector 245 RSUExampleScenario.node[18].veinsmobility acceleration ETV
+vector 246 RSUExampleScenario.node[18].veinsmobility co2emission ETV
+vector 247 RSUExampleScenario.node[19].veinsmobility acceleration ETV
+vector 248 RSUExampleScenario.node[19].veinsmobility co2emission ETV
+vector 249 RSUExampleScenario.node[20].veinsmobility acceleration ETV
+vector 250 RSUExampleScenario.node[20].veinsmobility co2emission ETV
+vector 251 RSUExampleScenario.node[21].veinsmobility acceleration ETV
+vector 252 RSUExampleScenario.node[21].veinsmobility co2emission ETV
+vector 253 RSUExampleScenario.node[22].veinsmobility acceleration ETV
+vector 254 RSUExampleScenario.node[22].veinsmobility co2emission ETV
+vector 255 RSUExampleScenario.node[23].veinsmobility acceleration ETV
+vector 256 RSUExampleScenario.node[23].veinsmobility co2emission ETV
+vector 257 RSUExampleScenario.node[24].veinsmobility acceleration ETV
+vector 258 RSUExampleScenario.node[24].veinsmobility co2emission ETV
+vector 259 RSUExampleScenario.node[25].veinsmobility acceleration ETV
+vector 260 RSUExampleScenario.node[25].veinsmobility co2emission ETV
+vector 261 RSUExampleScenario.node[26].veinsmobility acceleration ETV
+vector 262 RSUExampleScenario.node[26].veinsmobility co2emission ETV
+vector 263 RSUExampleScenario.node[27].veinsmobility acceleration ETV
+vector 264 RSUExampleScenario.node[27].veinsmobility co2emission ETV
+vector 265 RSUExampleScenario.node[28].veinsmobility acceleration ETV
+vector 266 RSUExampleScenario.node[28].veinsmobility co2emission ETV
+vector 267 RSUExampleScenario.node[29].veinsmobility acceleration ETV
+vector 268 RSUExampleScenario.node[29].veinsmobility co2emission ETV
+vector 269 RSUExampleScenario.node[30].veinsmobility acceleration ETV
+vector 270 RSUExampleScenario.node[30].veinsmobility co2emission ETV
+vector 271 RSUExampleScenario.node[31].veinsmobility acceleration ETV
+vector 272 RSUExampleScenario.node[31].veinsmobility co2emission ETV
+vector 273 RSUExampleScenario.node[32].veinsmobility acceleration ETV
+vector 274 RSUExampleScenario.node[32].veinsmobility co2emission ETV
+vector 275 RSUExampleScenario.node[33].veinsmobility acceleration ETV
+vector 276 RSUExampleScenario.node[33].veinsmobility co2emission ETV
+vector 277 RSUExampleScenario.node[34].veinsmobility acceleration ETV
+vector 278 RSUExampleScenario.node[34].veinsmobility co2emission ETV
+vector 279 RSUExampleScenario.node[35].veinsmobility acceleration ETV
+vector 280 RSUExampleScenario.node[35].veinsmobility co2emission ETV
+vector 281 RSUExampleScenario.node[36].veinsmobility acceleration ETV
+vector 282 RSUExampleScenario.node[36].veinsmobility co2emission ETV
+vector 283 RSUExampleScenario.node[37].veinsmobility acceleration ETV
+vector 284 RSUExampleScenario.node[37].veinsmobility co2emission ETV
+vector 285 RSUExampleScenario.node[38].veinsmobility acceleration ETV
+vector 286 RSUExampleScenario.node[38].veinsmobility co2emission ETV
+vector 287 RSUExampleScenario.node[39].veinsmobility acceleration ETV
+vector 288 RSUExampleScenario.node[39].veinsmobility co2emission ETV
+vector 289 RSUExampleScenario.node[40].veinsmobility acceleration ETV
+vector 290 RSUExampleScenario.node[40].veinsmobility co2emission ETV
+vector 291 RSUExampleScenario.node[41].veinsmobility acceleration ETV
+vector 292 RSUExampleScenario.node[41].veinsmobility co2emission ETV
+vector 293 RSUExampleScenario.node[42].veinsmobility acceleration ETV
+vector 294 RSUExampleScenario.node[42].veinsmobility co2emission ETV
+vector 295 RSUExampleScenario.node[43].veinsmobility acceleration ETV
+vector 296 RSUExampleScenario.node[43].veinsmobility co2emission ETV
+vector 297 RSUExampleScenario.node[44].veinsmobility acceleration ETV
+vector 298 RSUExampleScenario.node[44].veinsmobility co2emission ETV
+vector 299 RSUExampleScenario.node[45].veinsmobility acceleration ETV
+vector 300 RSUExampleScenario.node[45].veinsmobility co2emission ETV
+vector 301 RSUExampleScenario.node[46].veinsmobility acceleration ETV
+vector 302 RSUExampleScenario.node[46].veinsmobility co2emission ETV
+vector 303 RSUExampleScenario.node[47].veinsmobility acceleration ETV
+vector 304 RSUExampleScenario.node[47].veinsmobility co2emission ETV
+vector 305 RSUExampleScenario.node[48].veinsmobility acceleration ETV
+vector 306 RSUExampleScenario.node[48].veinsmobility co2emission ETV
+vector 307 RSUExampleScenario.node[49].veinsmobility acceleration ETV
+vector 308 RSUExampleScenario.node[49].veinsmobility co2emission ETV
+vector 309 RSUExampleScenario.node[50].veinsmobility acceleration ETV
+vector 310 RSUExampleScenario.node[50].veinsmobility co2emission ETV
+vector 311 RSUExampleScenario.node[51].veinsmobility acceleration ETV
+vector 312 RSUExampleScenario.node[51].veinsmobility co2emission ETV
+vector 313 RSUExampleScenario.node[52].veinsmobility acceleration ETV
+vector 314 RSUExampleScenario.node[52].veinsmobility co2emission ETV
+vector 315 RSUExampleScenario.node[53].veinsmobility acceleration ETV
+vector 316 RSUExampleScenario.node[53].veinsmobility co2emission ETV
+vector 317 RSUExampleScenario.node[54].veinsmobility acceleration ETV
+vector 318 RSUExampleScenario.node[54].veinsmobility co2emission ETV
+vector 319 RSUExampleScenario.node[55].veinsmobility acceleration ETV
+vector 320 RSUExampleScenario.node[55].veinsmobility co2emission ETV
+vector 321 RSUExampleScenario.node[56].veinsmobility acceleration ETV
+vector 322 RSUExampleScenario.node[56].veinsmobility co2emission ETV
+vector 323 RSUExampleScenario.node[57].veinsmobility acceleration ETV
+vector 324 RSUExampleScenario.node[57].veinsmobility co2emission ETV
+vector 325 RSUExampleScenario.node[58].veinsmobility acceleration ETV
+vector 326 RSUExampleScenario.node[58].veinsmobility co2emission ETV
+vector 327 RSUExampleScenario.node[59].veinsmobility acceleration ETV
+vector 328 RSUExampleScenario.node[59].veinsmobility co2emission ETV
+vector 329 RSUExampleScenario.node[60].veinsmobility acceleration ETV
+vector 330 RSUExampleScenario.node[60].veinsmobility co2emission ETV
+vector 331 RSUExampleScenario.node[61].veinsmobility acceleration ETV
+vector 332 RSUExampleScenario.node[61].veinsmobility co2emission ETV
+vector 333 RSUExampleScenario.node[62].veinsmobility acceleration ETV
+vector 334 RSUExampleScenario.node[62].veinsmobility co2emission ETV
+vector 335 RSUExampleScenario.node[63].veinsmobility acceleration ETV
+vector 336 RSUExampleScenario.node[63].veinsmobility co2emission ETV
+vector 337 RSUExampleScenario.node[64].veinsmobility acceleration ETV
+vector 338 RSUExampleScenario.node[64].veinsmobility co2emission ETV
+vector 339 RSUExampleScenario.node[65].veinsmobility speed ETV
+vector 340 RSUExampleScenario.node[66].veinsmobility speed ETV
+vector 341 RSUExampleScenario.node[67].veinsmobility speed ETV
+vector 342 RSUExampleScenario.node[68].veinsmobility speed ETV
+vector 343 RSUExampleScenario.node[69].veinsmobility speed ETV
+vector 344 RSUExampleScenario.node[70].veinsmobility speed ETV
+vector 345 RSUExampleScenario.node[71].veinsmobility speed ETV
+vector 346 RSUExampleScenario.node[65].veinsmobility acceleration ETV
+vector 347 RSUExampleScenario.node[65].veinsmobility co2emission ETV
+vector 348 RSUExampleScenario.node[66].veinsmobility acceleration ETV
+vector 349 RSUExampleScenario.node[66].veinsmobility co2emission ETV
+vector 350 RSUExampleScenario.node[67].veinsmobility acceleration ETV
+vector 351 RSUExampleScenario.node[67].veinsmobility co2emission ETV
+vector 352 RSUExampleScenario.node[68].veinsmobility acceleration ETV
+vector 353 RSUExampleScenario.node[68].veinsmobility co2emission ETV
+vector 354 RSUExampleScenario.node[69].veinsmobility acceleration ETV
+vector 355 RSUExampleScenario.node[69].veinsmobility co2emission ETV
+vector 356 RSUExampleScenario.node[70].veinsmobility acceleration ETV
+vector 357 RSUExampleScenario.node[70].veinsmobility co2emission ETV
+vector 358 RSUExampleScenario.node[71].veinsmobility acceleration ETV
+vector 359 RSUExampleScenario.node[71].veinsmobility co2emission ETV
+0	25744 40762 2 36239 1 1458 1458 1146.8350093069 5577.7628812439 5414982.7560257 22029955818.404
+1	66506 40765 2 36239 1 1458 1458 4327.7758963142 6462.3241553192 7865615.3114426 42870941746.575
+2	107271 40740 2 36239 1 1458 1458 1632.1515493469 5489.120017409 5495163.4536402 22618734836.809
+3	148011 40727 2 36239 1 1458 1458 4379.9188585567 6462.2334620223 8125547.982096 45755609069.682
+4	188738 40771 2 36239 1 1458 1458 1166.7830541594 5411.4691914633 5097349.1512822 19964490700.624
+5	229509 40747 2 36239 1 1458 1458 3897.7547785047 6818.9184895466 8204030.6661097 46744465736.24
+6	270256 40789 2 36239 1 1458 1458 1142.5439671521 5317.5559804656 4383885.7937124 14709796650.297
+7	311045 40750 2 36239 1 1458 1458 4251.0795603487 7153.9089724378 8459083.3790449 49786490898.504
+8	351795 40766 2 36239 1 1458 1458 981.81047569547 5268.0629110299 3682816.8850265 10775752363.169
+9	392561 40760 2 36239 1 1458 1458 4353.2016235265 6699.9845916325 8256135.4594366 47306659556.975
+10	433321 42207 2 36239 1 1458 1458 1127.6415091961 4416.0987725226 4032047.087565 12305319648.15
+11	475528 42198 2 36239 1 1458 1458 3897.749501564 6538.2057250897 7766359.5213614 41843732765.514
+12	517726 42221 2 36239 1 1458 1458 1092.6699584282 5077.8999244672 4584901.1708844 15853546061.178
+13	559947 42216 2 36239 1 1458 1458 4433.1972795638 6522.144271018 8123317.5984069 45722778900.327
+14	602163 42225 2 36239 1 1458 1458 1452.1811105799 5306.550714839 5121093.7919289 19562239417.511
+15	644388 42191 2 36239 1 1458 1458 4616.9665362546 6462.322757925 8252197.9061664 47180339413.256
+16	686579 42221 2 36239 1 1458 1458 1207.6465327894 5263.4193535236 4675128.9993147 16502044759.706
+17	728800 42219 2 36239 1 1458 1458 4711.474261106 6985.6193773333 8389669.9633276 48739522769.163
+18	771019 42228 2 36239 1 1458 1458 935.36701805893 4514.812397428 3968820.5066371 11717632317.135
+19	813247 42237 2 36239 1 1458 1458 4422.1241328012 6803.0488438028 8140114.3959596 45826550516.623
+20	855484 42226 2 36239 1 1458 1458 1962.4920850647 5375.1721975753 4999056.836526 18336020678.763
+21	897710 42215 2 36239 1 1458 1458 5079.184314329 6985.5083055515 8754042.567618 52937078444.461
+22	939925 42238 2 36239 1 1458 1458 1284.6329196311 4659.9679466883 4010499.8972374 12025850413.54
+23	982163 42240 2 36239 1 1458 1458 5136.0499465378 7245.7803807369 8724418.97277 52476227566.499
+24	1024403 42207 2 36239 1 1458 1458 794.3279675714 5081.301064142 4009159.2912406 12582811465.567
+25	1066610 42217 2 36239 1 1458 1458 3891.0949434398 6525.8173359737 8036370.0933757 44945473788.133
+26	1108827 42219 2 36239 1 1458 1458 1969.1462591308 5337.6258019029 4855200.5430503 17490300098.17
+27	1151046 42222 2 36239 1 1458 1458 4245.9381391925 6457.6780160705 7831035.6280125 42592005038.7
+28	1193268 42225 2 36239 1 1458 1458 1535.60926606 4593.0639682943 4261308.9813067 13299384230.739
+29	1235493 42218 2 36239 1 1458 1458 4653.6748374774 6986.198349717 8466454.3840356 49582918510.078
+30	1277711 42217 2 36239 1 1458 1458 1128.3353229634 5437.8014860941 3798947.1021184 12178446981.225
+31	1319928 42234 2 36239 1 1458 1458 3897.9260595942 6437.029269039 7710129.4767196 41204990237.767
+32	1362162 42222 2 36239 1 1458 1458 1139.1924671866 5266.3469229966 4402098.4054411 14965620339.078
+33	1404384 42234 2 36239 1 1458 1458 4274.4519819176 6622.5838997264 8068125.8671569 45153635531.799
+34	1446618 42200 2 36239 1 1458 1458 1166.8835661623 5277.8253656094 4474653.2577514 15402477427.533
+35	1488818 42198 2 36239 1 1458 1458 4554.2469143856 6428.5566394366 8228614.5982095 46797943804.077
+36	1531016 42223 2 36239 1 1458 1458 1231.0893781886 3995.2693139332 4086324.5776644 12054421101.663
+37	1573239 42235 2 36239 1 1458 1458 4463.3745549553 6574.7976494836 8200154.6951602 46570131749.427
+38	1615474 42208 2 36239 1 1458 1458 908.22436647155 5284.6281493364 4810895.2896472 18316100293.436
+39	1657682 42226 2 36239 1 1458 1458 4570.3084680983 6986.1112705335 8491335.5646809 49936775821.826
+40	1699908 42206 2 36239 1 1458 1458 1127.6906556955 5434.40361214 4633109.1610293 16089813538.61
+41	1742114 42233 2 36239 1 1458 1458 3897.4887000006 6363.5255167656 7530632.7126764 39357398821.702
+42	1784347 42208 2 36239 1 1458 1458 904.84714024191 5116.1099670832 4261217.6672477 14185571195.726
+43	1826555 42224 2 36239 1 1458 1458 3897.7448772918 6513.3616473712 7945164.2516734 43949388323.177
+44	1868779 42232 2 36239 1 1458 1458 1139.2414549692 4740.8646451092 3757598.6722765 11181244523.51
+45	1911011 42223 2 36239 1 1458 1458 4325.3442367911 6624.731031375 8080910.8517299 45093055490.009
+46	1953234 42210 2 36239 1 1458 1458 1571.87 4932.6974878184 4735806.5785069 16455636072.82
+47	1995444 42190 2 36239 1 1458 1458 4620.2112136821 6556.5464200292 8229201.2926143 46965753826.099
+48	2037634 42199 2 36239 1 1458 1458 1666.7517605535 5218.147493553 5323115.4913323 20616751533.271
+49	2079833 42209 2 36239 1 1458 1458 5135.9679257167 7492.1461608645 8999556.6889745 56099136473.357
+50	2122042 42246 2 36239 1 1458 1458 1577.8809926514 5406.0202524587 4758192.7555898 16872589016.851
+51	2164288 42211 2 36239 1 1458 1458 4556.8604936296 7213.1005529579 8804780.1129725 53631248601.208
+52	2206499 42199 2 36239 1 1458 1458 1540.8680454818 5363.0787686556 4981920.2589343 18160576353.511
+53	2248698 42242 2 36239 1 1458 1458 4435.9616426294 6427.576958951 8104565.3064068 45341691536.198
+54	2290940 42181 2 36239 1 1458 1458 1703.6128085132 5565.8964952431 5126103.4309583 19665572034.028
+55	2333121 42208 2 36239 1 1458 1458 4402.1917301421 6461.7224902649 8132316.2432997 45920307329.222
+56	2375329 42234 2 36239 1 1458 1458 1128.8047779684 4598.7369502239 3504808.852208 9542658162.3641
+57	2417563 42218 2 36239 1 1458 1458 4090.8845215635 6547.1599559775 7712188.5566724 41320267593.19
+58	2459781 42215 2 36239 1 1458 1458 1139.177536847 5156.7148043229 4633575.9967822 16490669662.529
+59	2501996 42236 2 36239 1 1458 1458 4314.2360971436 7336.0954419879 8419883.1014792 49351922118.53
+60	2544232 42208 2 36239 1 1458 1458 935.02816465456 5473.7367950147 4035913.406519 14017649722.398
+61	2586440 42236 2 36239 1 1458 1458 4617.6704380252 7491.9708243527 8478098.1281295 49953449389.37
+62	2628676 42209 2 36239 1 1458 1458 1139.2717520112 5411.2911239474 4482057.1472368 15223943654.374
+63	2670885 42209 2 36239 1 1458 1458 4201.5967965551 6513.7031816913 7993582.8619149 44398267263.35
+64	2713094 42245 2 36239 1 1458 1458 1223.0762173788 4509.2574405077 3858363.9655673 11340085488.517
+65	2755339 42239 2 36239 1 1458 1458 4620.6068596995 7269.4493572495 8576523.0863242 50895556624.793
+66	2797578 42201 2 36238 1 1457 1457 1125.1988451666 5477.7095904984 5272617.6569724 21719273944.425
+67	2839779 42187 2 36238 1 1457 1457 3887.9945923033 6428.4749679358 7983014.4146186 44185123415.537
+68	2881966 42171 2 36238 1 1457 1457 1125.3513563015 5066.5150208352 4198195.1023563 13799601710.961
+69	2924137 42187 2 36238 1 1457 1457 4406.1560601268 6695.6042360242 8038195.8139913 45051539183.163
+70	2966324 42209 2 36238 1 1457 1457 1550.4702832257 5021.3504397643 4920597.1912433 17709939189.669
+71	3008533 42186 2 36238 1 1457 1457 4981.1697542308 6985.3738355709 8938274.2594106 55144055188.031
+72	3050719 42213 2 36238 1 1457 1457 1321.9895294939 4519.037417946 4229651.8850669 13160993721.858
+73	3092932 42183 2 36238 1 1457 1457 4507.619493273 6821.3487947568 8302265.9212478 47746502430.275
+74	3135115 42174 2 36238 1 1457 1457 1125.1985681233 5437.8986326669 4538088.7534943 16008232309.51
+75	3177289 42202 2 36238 1 1457 1457 3891.5295260519 7213.0463426649 8554756.6367289 51312110009.626
+76	3219491 42202 2 36238 1 1457 1457 1342.9263990125 5363.0894425961 5215365.6735758 20514716558.657
+77	3261693 42216 2 36238 1 1457 1457 4620.7408662034 6462.3299590407 8700027.224135 52164789259.237
+78	3303909 42191 2 36238 1 1457 1457 1124.9843585001 5437.5879777839 4579438.4742772 16287161306.879
+79	3346100 42177 2 36238 1 1457 1457 3891.2150903557 6428.4238879132 7610004.6114041 40238892505.662
+80	3388277 42189 2 36238 1 1457 1457 1422.0684766683 5373.108811846 5435003.2102805 21930481347.707
+81	3430466 42169 2 36238 1 1457 1457 4937.831425175 7553.9902443764 8642294.9868529 51792197315.653
+82	3472635 42186 2 36238 1 1457 1457 1226.9763709637 4987.6714264036 4025605.2858807 12310114059.515
+83	3514821 42192 2 36238 1 1457 1457 4547.6675042143 6461.3968995854 8106768.9555659 45506932181.619
+84	3557013 42196 2 36238 1 1457 1457 2017.6340381874 5437.9296262708 5210490.6933383 19948531827.11
+85	3599209 42194 2 36238 1 1457 1457 4517.1088086949 6818.162836883 8129973.4792586 45890977503.397
+86	3641403 42173 2 36238 1 1457 1457 1281.2865142651 4576.5077238299 4411796.8450291 14350712180.637
+87	3683576 42176 2 36238 1 1457 1457 4736.4488340371 6985.7261092271 8636865.1982682 51657674945.016
+88	3725752 42195 2 36238 1 1457 1457 1966.7610967261 4880.3825400653 4583773.1943142 15102470505.644
+89	3767947 42199 2 36238 1 1457 1457 4348.3755301496 6462.224455619 8322219.2763217 48053972053.253
+90	3810146 42149 2 36238 1 1457 1457 1179.5638144166 5031.2810019323 4390218.7608659 14501881495.854
+91	3852295 42170 2 36238 1 1457 1457 4600.9850045161 7154.7039077772 8440422.0664875 49592142915.281
+92	3894465 42183 2 36238 1 1457 1457 996.24456244011 5434.44505191 4149999.1078979 14261213484.233
+93	3936648 42199 2 36238 1 1457 1457 3897.864625716 6300.0597350136 7733234.4659711 41440248385.812
+94	3978847 42190 2 36238 1 1457 1457 1124.9809984961 5411.7235989551 4141515.0934002 13041286140.702
+95	4021037 42198 2 36238 1 1457 1457 3891.1250293254 6793.5398793327 7775248.971203 42312208901.169
+96	4063235 42197 2 36238 1 1457 1457 1139.1340760583 5440.0467105552 5056850.4040694 19270489267.228
+97	4105432 42174 2 36238 1 1457 1457 4325.0407127616 6731.86 8156759.4672337 46191861074.854
+98	4147606 42210 2 36238 1 1457 1457 811.4209418743 5253.6764911451 3770392.6218271 12430312296.497
+99	4189816 42194 2 36238 1 1457 1457 3891.4580723514 6462.0531326658 8122074.8677625 45802285459.262
+100	4232010 43645 2 36238 1 1457 1457 1538.8177022435 5230.365135567 5067912.4101325 18559740205.963
+101	4275655 43645 2 36238 1 1457 1457 4489.5652820316 6461.7039555428 8198919.8975327 46525420174.826
+102	4319300 43649 2 36238 1 1457 1457 1442.6458332083 5411.7394918293 5028188.3949841 18639321449.945
+103	4362949 43647 2 36238 1 1457 1457 4616.6118613552 6636.2831232422 8068606.9318796 45047861624.608
+104	4406596 43647 2 36238 1 1457 1457 1139.2477086747 5437.8649038277 3662613.2960834 10983552213.826
+105	4450243 43651 2 36238 1 1457 1457 4526.7876169336 6126.304207039 7539732.1689323 39213585979.096
+106	4493894 43623 2 36238 1 1457 1457 1592.2615876577 5373.4841559303 5599397.4047903 23082450164.952
+107	4537517 43664 2 36238 1 1457 1457 5314.5723549286 7639.240659137 8815565.1344085 53724774214.788
+108	4581181 43642 2 36238 1 1457 1457 1125.4411913816 5475.6719146108 5084596.6915105 19925510983.854
+109	4624823 43654 2 36238 1 1457 1457 3888.3728835547 7044.6138364539 8050349.2565502 45101104528.676
+110	4668477 43647 2 36238 1 1457 1457 1948.7730513657 5437.4273106059 5874117.7092471 24757742399.173
+111	4712124 43664 2 36238 1 1457 1457 4279.9667187292 6462.3219229784 7964751.4824827 44067435751.7
+112	4755788 43642 2 36238 1 1457 1457 1125.276617175 4661.3987065605 4331759.1562655 14262337113.915
+113	4799430 43642 2 36238 1 1457 1457 3888.0004592248 7555.0305193092 8296945.9458534 48124287251.443
+114	4843072 43659 2 36238 1 1457 1457 1127.819597337 5315.4272669147 5116210.3931004 19288332645.699
+115	4886731 43642 2 36238 1 1457 1457 3897.6008551996 7045.7943330437 8309574.6656458 48194113858.055
+116	4930373 43671 2 36238 1 1457 1457 1921.5772733104 5391.3616680661 5022332.8278635 18792605384.323
+117	4974044 43657 2 36238 1 1457 1457 4465.9384913515 6771.6604665478 8472696.3448177 49630585630.778
+118	5017701 43657 2 36238 1 1457 1457 803.28642392985 5036.9787491395 4376138.8636163 14975656099.917
+119	5061358 43642 2 36238 1 1457 1457 4486.3950414024 6474.7113205817 7986180.9898389 44266975148.736
+120	5105000 43661 2 36238 1 1457 1457 1142.7352850046 5278.3089763516 4390835.8582065 14794867551.988
+121	5148661 43644 2 36238 1 1457 1457 4343.1080701885 6699.9133003328 8124397.5713431 45762681700.273
+122	5192305 43644 2 36238 1 1457 1457 1127.5809058745 5411.3023998012 4301577.0078127 14210263624.784
+123	5235949 43625 2 36238 1 1457 1457 3897.7180868088 7406.7335509837 7711672.6690547 41669260297.059
+124	5279574 43649 2 36238 1 1457 1457 1640.4805260809 4770.0698542172 4510559.9761251 15148833942.676
+125	5323223 43653 2 36238 1 1457 1457 4471.1282181139 6428.3207764471 8324307.7815784 47905170539.593
+126	5366876 43629 2 36238 1 1457 1457 1142.419067941 4509.7229065365 3512646.7911634 9702796623.898
+127	5410505 43629 2 36238 1 1457 1457 4440.3014868343 6708.100966881 8234517.0788444 46959447858.723
+128	5454134 43650 2 36238 1 1457 1457 1382.0360287485 5101.5420189847 4510463.3376811 15047397979.983
+129	5497784 43663 2 36238 1 1457 1457 4617.0393509501 6428.4607768605 8065576.7490795 44925435813.065
+130	5541447 43641 3 36238 2 1457 1456 2760.9563700542 5437.7594715202 6049085.3600981 25825877051.958
+131	5585088 43627 3 36238 2 1457 1456 4524.0186175182 6771.7496312069 8359860.4525402 48428280059.056
+132	5628715 43625 3 36238 2 1457 1456 2497.7626210648 4839.1623081957 5228726.7341403 19440445751.824
+133	5672340 43642 3 36238 2 1457 1456 4656.7823289361 7045.5086518855 8676680.5054053 52279305120.048
+134	5715982 43643 3 36238 2 1457 1456 1722.9206397651 5411.3062808379 5200797.5599468 19974319833.308
+135	5759625 43629 3 36238 2 1457 1456 4746.0344834924 6428.3598275834 8207113.4689606 46462056765.511
+136	5803254 43616 3 36238 2 1457 1456 1200.3477348484 5281.4739831237 4303477.5339516 14676641425.406
+137	5846870 43649 3 36238 2 1457 1456 4637.3943074087 7001.2251364439 8445653.0331584 49340666497.988
+138	5890519 43601 3 36238 2 1457 1456 1139.2479887039 4416.3727926556 3768859.589302 11065008177.871
+139	5934120 43643 3 36238 2 1457 1456 4613.4832713372 6706.924155587 7904424.132736 43290179121.98
+140	5977763 43617 3 36238 2 1457 1456 1497.3801551827 5245.0166920589 4598784.5258455 15968266733.742
+141	6021380 43602 3 36238 2 1457 1456 4646.2500465908 6573.3943531015 8395483.8210603 48725002613.466
+142	6064982 43628 3 36238 2 1457 1456 1173.80318394 5209.1989872239 4298319.8397418 13960342109.634
+143	6108610 43613 3 36238 2 1457 1456 4348.1398594431 6570.5989596126 8536022.824986 50413368640.58
+144	6152223 43442 3 36239 2 1458 1457 0 34.111394767029 24160.912717668 474320.13232709
+145	6195665 43607 3 36239 2 1458 1457 0 32.02559932105 23086.012342463 410426.7690399
+146	6239272 43623 3 36239 2 1458 1457 0 38.745433817666 28064.056600877 656443.35071199
+147	6282895 43326 3 36239 2 1458 1457 0 25.007068990457 20055.382985615 309518.18764117
+148	6326221 43659 3 36239 2 1458 1457 1.0555698618037 26.251872171785 20704.922036025 328650.35177752
+149	6369880 43486 3 36239 2 1458 1457 0 28.477088845579 23403.704011888 434078.14114001
+150	6413366 43299 3 36239 2 1458 1457 0 23.158363968057 20358.214436857 328445.06535588
+151	6456665 43563 3 36239 2 1458 1457 0 31.691053001434 24903.125657739 480175.14105114
+152	6500228 43680 3 36239 2 1458 1457 3.7148900140085 28.919353971271 21014.378903881 339177.42513694
+153	6543908 43570 3 36239 2 1458 1457 0 23.915541218732 20810.433942237 339571.65067578
+154	6587478 43643 3 36239 2 1458 1457 0 20.116479485526 15610.377483334 186927.73846542
+155	6631121 43019 3 36239 2 1458 1457 0 22.885138871765 18719.893389754 270680.31995947
+156	6674140 43651 3 36239 2 1458 1457 3.9258292006139 33.845342536019 23714.928054857 447846.35050433
+157	6717791 43524 3 36239 2 1458 1457 0 26.069998859082 20437.707704974 319772.45729084
+158	6761315 43609 3 36239 2 1458 1457 0 32.864684716052 21726.924774504 369106.57944452
+159	6804924 43662 3 36239 2 1458 1457 3.1070200932372 27.054834553039 21268.975781497 365403.78140214
+160	6848586 43508 3 36239 2 1458 1457 0 30.714470127842 21668.005883452 365339.64457764
+161	6892094 43671 3 36239 2 1458 1457 0 20.809644861753 17658.200044205 234177.34379649
+162	6935765 43238 3 36239 2 1458 1457 0 20.904767225782 18317.635971345 262631.48957372
+163	6979003 43378 3 36239 2 1458 1457 0 30.157168160984 19976.872845307 310670.18738908
+164	7022381 43356 3 36239 2 1458 1457 0 29.859989100159 23736.884347799 454243.84257716
+165	7065737 43481 3 36239 2 1458 1457 0 31.174255282924 23406.151235892 436551.88971687
+166	7109218 43662 3 36239 2 1458 1457 0.40224078287951 28.202608399645 21763.073932113 358465.50909773
+167	7152880 43481 3 36239 2 1458 1457 0 28.741418412595 23014.131198857 416508.94389926
+168	7196361 43638 3 36239 2 1458 1457 0 29.266830900268 22012.640413337 374364.35419341
+169	7239999 43640 3 36239 2 1458 1457 0 26.314425104649 21452.446193376 353742.34279655
+170	7283639 43454 3 36239 2 1458 1457 0 33.026437945429 22471.123718334 404956.55166928
+171	7327093 43577 3 36239 2 1458 1457 0 23.403765470093 20023.668462218 304195.77795453
+172	7370670 43496 3 36239 2 1458 1457 0 21.908280667771 21415.045951085 354236.48626959
+173	7414166 43489 3 36239 2 1458 1457 0 28.597005777256 21644.016496602 369623.15520115
+174	7457655 43635 3 36239 2 1458 1457 4.0083179839642 31.421901189461 23014.814163213 407773.32260652
+175	7501290 43241 3 36239 2 1458 1457 0 32.095355387947 22827.694456355 418505.95934081
+176	7544531 43601 3 36239 2 1458 1457 0 19.576460483089 18392.214359518 254546.87487179
+177	7588132 43622 3 36238 2 1457 1456 2.8635925427935 26.987517952008 22932.287436047 409228.1979361
+178	7631754 43579 3 36238 2 1457 1456 0 26.23039605788 20338.736876885 321963.39459785
+179	7675333 43628 3 36238 2 1457 1456 0.018284367503386 23.3574590231 17515.213152505 234853.91597927
+180	7718961 43535 3 36238 2 1457 1456 0 19.757357565404 19693.487150925 294757.0972676
+181	7762496 43567 3 36238 2 1457 1456 0 30.799776588742 20827.289882124 345461.99282574
+182	7806063 43625 3 36238 2 1457 1456 3.2406882499497 25.224985077269 19622.062265546 291867.91105013
+183	7849688 43541 3 36238 2 1457 1456 0 28.28084252906 21787.779670737 385871.91193134
+184	7893229 43543 3 36238 2 1457 1456 0 24.415273083127 19978.102421825 303696.47824434
+185	7936772 43509 3 36238 2 1457 1456 0 32.811963590626 22708.70993789 406118.12373583
+186	7980281 43602 3 36238 2 1457 1456 0 25.899725210266 21353.189601301 352995.03233848
+187	8023883 43558 3 36238 2 1457 1456 0 20.792526500381 16608.576186141 211074.41070288
+188	8067441 42999 3 36238 2 1457 1456 0 25.674769541031 20455.548759538 336902.8520252
+189	8110440 43123 3 36238 2 1457 1456 0 19.208078244003 17955.254399911 250478.84605248
+190	8153563 43496 3 36238 2 1457 1456 0 27.633320527798 22178.423262858 392782.68504221
+191	8197059 43531 3 36238 2 1457 1456 0 28.344569921654 22416.297335283 413921.57960056
+192	8240590 43547 3 36238 2 1457 1456 0 33.958088553002 24458.164371249 480780.87383689
+193	8284137 42961 3 36238 2 1457 1456 0 29.09737748963 19415.864502694 314187.92376074
+194	8327098 43223 3 36238 2 1457 1456 0 24.517088519595 18707.994249893 274512.23025606
+195	8370321 43601 3 36238 2 1457 1456 0 28.135227899478 22258.96833547 387064.61073562
+196	8413922 43508 3 36238 2 1457 1456 0 33.408433471663 23861.640691387 448519.4517468
+197	8457430 43612 3 36238 2 1457 1456 2.3150636153753 19.010414171764 15667.906468241 187393.46121335
+198	8501042 43598 3 36238 2 1457 1456 0 37.261610724772 28192.60647932 638467.11961893
+199	8544640 43590 3 36238 2 1457 1456 0.52 28.891315658823 23327.60684367 435075.02064838
+200	8588230 43559 3 36238 2 1457 1456 0 28.913658131871 22637.322109664 410123.63419656
+201	8631789 43242 3 36238 2 1457 1456 0 27.925773093818 21105.201374991 361371.50581975
+202	8675031 43594 3 36238 2 1457 1456 0 22.548272836871 18108.475383511 249445.34197078
+203	8718625 43554 3 36238 2 1457 1456 0 25.776612405348 21504.475280624 356874.5951864
+204	8762179 43582 3 36238 2 1457 1456 0 26.779500192926 21086.115956752 339307.72020442
+205	8805761 43441 3 36238 2 1457 1456 0 30.07199637271 25362.178635814 516158.16069759
+206	8849202 43567 3 36238 2 1457 1456 0 32.767525195641 22569.153923983 410986.58143782
+207	8892769 43605 3 36238 2 1457 1456 0 21.209056103972 17047.438271345 218527.10411529
+208	8936374 42832 3 36238 2 1457 1456 0 29.274423126555 22816.680688838 420739.16020943
+209	8979206 45313 4 36239 3 1458 1456 -4.5 2.4611891868152 14.151542553408 4054.964205269
+210	9024519 41195 4 36239 3 1458 1456 0.20383999563142 23.540512834782 5896.7542530155 37604.419288952
+211	9065714 45744 4 36239 3 1458 1456 -4.5 2.5082618493005 0.086059538626573 3492.824326287
+212	9111458 41496 4 36239 3 1458 1456 -1.3620363149048 22.301679485775 5316.3425309216 32239.060123965
+213	9152954 44963 4 36239 3 1458 1456 -4.5 2.3915186167345 2.5666156687166 5104.6763772447
+214	9197917 40846 4 36239 3 1458 1456 0.18830886612234 25.88605546267 7669.1667224747 66280.869504126
+215	9238763 45047 4 36239 3 1458 1456 -4.5 2.423363412926 1.9273564160817 3893.3410414522
+216	9283810 40655 4 36239 3 1458 1456 0.60771314060865 15.908938702327 5090.5809711768 30332.30515145
+217	9324465 46196 4 36239 3 1458 1456 -4.5 2.426580770649 -5.4415832159984 2657.8955600445
+218	9370661 41738 4 36239 3 1458 1456 0.67944440276234 15.312553688691 4441.8264182832 21219.146629859
+219	9412399 45882 4 36239 3 1458 1456 -4.5 2.5014620378939 -0.029831658250192 2907.3439801389
+220	9458281 41788 4 36239 3 1458 1456 0.973 16.703427132027 5018.787259061 26119.531888709
+221	9500069 45394 4 36239 3 1458 1456 -4.5 2.5044526989525 4.6657367590142 3338.7240484633
+222	9545463 41031 4 36239 3 1458 1456 0.8510098713856 14.694350980232 4826.1035054112 26514.376243619
+223	9586494 45869 4 36239 3 1458 1456 -4.5 2.4016187790106 18.827433150187 2956.901905012
+224	9632363 41714 4 36239 3 1458 1456 -0.62887983003156 19.767202642049 5432.5891017128 32463.915017702
+225	9674077 45743 4 36239 3 1458 1456 -4.5032659797941 2.3505661663972 7.5761265384344 3480.1680626586
+226	9719820 41196 4 36239 3 1458 1456 -0.83923558546144 17.055541336558 4967.7219267629 27659.603557159
+227	9761016 45243 4 36239 3 1458 1456 -4.5 2.3801764636231 3.0505169601601 4426.3712813833
+228	9806259 41089 4 36239 3 1458 1456 0.27293576667955 15.267551643009 5388.1022771133 31816.73239858
+229	9847348 46543 4 36239 3 1458 1456 -4.5 2.4632618031604 -1.9882949755488 1728.9415639445
+230	9893891 42129 4 36239 3 1458 1456 0.973 11.694362016584 3365.2663149062 11823.792424351
+231	9936020 45006 4 36239 3 1458 1456 -4.5 2.4469446798507 0.038147907655223 3721.0971900996
+232	9981026 40909 4 36239 3 1458 1456 0.973 14.260446718145 4681.7790243256 24380.195635915
+233	10021935 45248 4 36239 3 1458 1456 -4.5 2.3787875856832 9.220005565481 4590.5543516309
+234	10067183 41155 4 36239 3 1458 1456 0.973 21.741813877757 6187.3116169936 42666.780224091
+235	10108338 45918 4 36239 3 1458 1456 -4.5 2.367532962741 0.047811754737054 3030.8949187182
+236	10154256 41684 4 36239 3 1458 1456 0.973 15.013777137853 4549.3759921096 23012.66412012
+237	10195940 45537 4 36239 3 1458 1456 -4.5 2.39000106778 18.573144967652 3771.4701825281
+238	10241477 41188 4 36239 3 1458 1456 -0.08141561771468 20.464198597292 5362.781227774 33190.468724254
+239	10282665 46260 4 36239 3 1458 1456 -4.5 2.4064294568333 -2.4408166723206 2619.6982731947
+240	10328925 41938 4 36239 3 1458 1456 0.973 17.009119550735 4605.0870201679 22194.329435426
+241	10370863 45527 4 36239 3 1458 1456 -4.5 2.4228917963337 5.6144637220369 3681.7411870609
+242	10416390 41417 4 36239 3 1458 1456 0.973 18.754451863459 5201.429512664 30826.506358307
+243	10457807 46839 4 36239 3 1458 1456 -4.5 2.3125644889101 0.042874415966216 1291.3442697865
+244	10504646 42612 4 36239 3 1458 1456 0.973 12.067469108618 3337.2043624955 10437.554081121
+245	10547258 45519 4 36239 3 1458 1456 -4.5 2.4174279660848 3.2763562644931 3065.1436775419
+246	10592777 41315 4 36239 3 1458 1456 0.66136783461898 13.054995336466 4306.7580784691 20489.183039479
+247	10634092 45190 4 36239 3 1458 1456 -4.5 2.3622860914282 -2.9983332742101 4117.7315505918
+248	10679282 40831 4 36239 3 1458 1456 0.973 18.811466792981 5189.5251939958 31595.079314569
+249	10720113 45679 4 36239 3 1458 1456 -4.5 2.3735132774152 -7.0316038982331 3213.8325444831
+250	10765792 41571 4 36239 3 1458 1456 0.973 19.483085297291 5303.3118761043 30666.354298935
+251	10807363 45548 4 36239 3 1458 1456 -4.5 2.4771145505831 7.1513403812735 3611.75598354
+252	10852911 41399 4 36239 3 1458 1456 0.42301681926539 19.691393968502 5475.4398409892 32755.069647096
+253	10894310 45856 4 36239 3 1458 1456 -4.5 2.3518498145137 7.5755638720747 3066.9479442498
+254	10940166 41603 4 36239 3 1458 1456 0.50201874225249 17.464555257736 4890.2635683959 26808.153092302
+255	10981769 45629 4 36239 3 1458 1456 -4.5 2.4966814668447 2.886835633229 3523.0454617827
+256	11027398 41427 4 36239 3 1458 1456 0.52522893282877 16.938978599394 5287.3886977426 30538.562046405
+257	11068825 45667 4 36239 3 1458 1456 -4.5 2.3676454546978 -3.8850826630552 3703.5295205689
+258	11114492 41279 4 36239 3 1458 1456 0.15798013821576 17.920955036467 5239.2357578451 30775.267735617
+259	11155771 45120 4 36239 3 1458 1456 -4.5 2.3508505457267 -6.7926905853661 4724.2013484451
+260	11200891 40772 4 36239 3 1458 1456 0.21913024026958 16.65853801606 5703.1547283905 36381.316853016
+261	11241663 44956 4 36239 3 1458 1456 -4.5 2.3941244917829 9.7197800430386 5016.756376183
+262	11286619 40666 4 36239 3 1458 1456 -0.22135051198717 21.24435868512 6190.6666238752 44990.115876311
+263	11327285 46187 4 36239 3 1458 1456 -4.5 2.425797160943 0.46193474965421 2467.4891484281
+264	11373472 42111 4 36239 3 1458 1456 0.84685728874079 13.451890226903 4202.3521022971 18940.244268242
+265	11415583 45380 4 36239 3 1458 1456 -4.5 2.4500719312089 6.329684058013 4010.2758397235
+266	11460963 41143 4 36239 3 1458 1456 0.973 14.0011002691 5348.4725871158 31880.018562022
+267	11502106 45415 4 36239 3 1458 1456 -4.5 2.3589442045311 -5.222335778458 3749.0383382846
+268	11547521 41419 4 36239 3 1458 1456 0.60081611485422 16.986602605349 5155.8882894926 29473.985610843
+269	11588940 45440 4 36239 3 1458 1456 -4.5 2.444228660306 11.548162781019 4118.3254534711
+270	11634380 41386 4 36239 3 1458 1456 -1.2574836872839 20.406413725928 5675.8010747833 36486.17850659
+271	11675766 45052 4 36239 3 1458 1456 -4.5 2.489402275777 -8.1282450132896 3989.5705729457
+272	11720818 40839 4 36239 3 1458 1456 0.48149933036677 20.647856460729 5634.9046184379 36631.345154133
+273	11761657 46238 4 36238 3 1457 1455 -4.5 2.3206280051009 7.2831119185461 2087.6683209592
+274	11807895 42012 4 36238 3 1457 1455 0.973 12.179264640999 3839.6668133345 15123.951121637
+275	11849907 46537 4 36238 3 1457 1455 -4.5 2.3303756528185 9.1345360372563 1695.2589616647
+276	11896444 42521 4 36238 3 1457 1455 0.973 16.025310229939 4364.878727072 19208.912148497
+277	11938965 45841 4 36238 3 1457 1455 -4.5 2.3982136620837 7.0171895051265 3242.5882861121
+278	11984806 41571 4 36238 3 1457 1455 0.973 15.177155351392 4673.3641528247 23634.516983328
+279	12026377 46159 4 36238 3 1457 1455 -4.5 2.3350990531221 6.116938964737 2552.7474073992
+280	12072536 41773 4 36238 3 1457 1455 0.973 14.520323690527 3973.4477151519 17219.512634114
+281	12114309 46353 4 36238 3 1457 1455 -4.5 2.2963246161235 16.481012739572 2096.158276312
+282	12160662 42116 4 36238 3 1457 1455 0.973 12.266671501351 4016.446112594 16633.965257774
+283	12202778 45693 4 36238 3 1457 1455 -4.5 2.3840332728016 -7.1826606319337 3421.5664636605
+284	12248471 41443 4 36238 3 1457 1455 0.6046602218819 19.633615252067 4924.1826561682 27404.449040308
+285	12289914 46215 4 36238 3 1457 1455 -4.5 2.4496840709704 3.6046324639505 2373.5036603122
+286	12336129 41978 4 36238 3 1457 1455 0.776217024792 15.069589500225 4165.497097829 18861.613725931
+287	12378107 46073 4 36238 3 1457 1455 -4.5 2.4793865086301 7.6518401836873 2472.1884632657
+288	12424180 41952 4 36238 3 1457 1455 0.38632621160347 17.855833337729 4632.6899458832 23230.773797791
+289	12466132 46072 4 36238 3 1457 1455 -4.5 2.3057959534717 0.034983462968381 2559.5722549305
+290	12512204 41716 4 36238 3 1457 1455 0.73629745953743 14.403786367401 4284.3159790184 20428.402422788
+291	12553920 44971 4 36238 3 1457 1455 -4.5 2.4474663168285 8.1559170220631 5193.3777587509
+292	12598891 40655 4 36238 3 1457 1455 0.973 21.203145777048 6264.6063912974 44355.498073915
+293	12639546 46323 4 36238 3 1457 1455 -4.5 2.3237901948532 15.835432171748 2088.8520402388
+294	12685869 42247 4 36238 3 1457 1455 0.973 15.551770800982 4280.5569093339 18808.88227506
+295	12728116 46580 4 36238 3 1457 1455 -4.5 2.3986893582554 0.057956548517105 1583.2316044471
+296	12774696 42254 4 36238 3 1457 1455 0.973 11.798100147746 3386.5313786845 11363.975705415
+297	12816950 44515 4 36238 3 1457 1455 -4.5 2.4665194994793 12.844541437167 4885.829238227
+298	12861465 40511 4 36238 3 1457 1455 -0.0015658684162405 16.210738024718 5668.0180389401 37210.141602921
+299	12901976 45618 4 36238 3 1457 1455 -4.5 2.3856484374125 0.0028808648861007 2404.9532249744
+300	12947594 41475 4 36238 3 1457 1455 0.973 12.992277186129 3955.0890975404 16769.117058855
+301	12989069 46137 4 36238 3 1457 1455 -4.5 2.4078618814726 -0.0098278313898517 2621.7344613522
+302	13035206 41891 4 36238 3 1457 1455 0.973 17.409927645711 4658.5755626117 22543.711359404
+303	13077097 45902 4 36238 3 1457 1455 -4.5 2.3999043082795 4.8517324868799 3031.0055626946
+304	13122999 41664 4 36238 3 1457 1455 0.96736814409735 18.675958349406 5017.4702977249 27083.114940843
+305	13164663 45379 4 36238 3 1457 1455 -4.5 2.3382652945467 9.294449428746 3975.6378948672
+306	13210042 41282 4 36238 3 1457 1455 0.90647580024418 19.894578339032 6014.7812101468 40853.203018946
+307	13251324 45090 4 36238 3 1457 1455 -4.5 2.4249189729296 7.8699164802334 3481.8994057428
+308	13296414 41021 4 36238 3 1457 1455 0.35732847047882 18.780672044714 4720.8738749866 25024.837192587
+309	13337435 45608 4 36238 3 1457 1455 -4.5 2.5108892103797 6.5213927025598 2943.5063156216
+310	13383043 41511 4 36238 3 1457 1455 0.96046997785915 14.75823643201 4263.455111948 19621.38660985
+311	13424554 45928 4 36238 3 1457 1455 -4.5 2.3142148160934 0.09485041634877 3048.6589905755
+312	13470482 41699 4 36238 3 1457 1455 0.973 19.295068490665 4925.6151781381 26361.409291798
+313	13512181 45087 4 36238 3 1457 1455 -4.5 2.4557991861715 9.6085779141049 4525.7982640789
+314	13557268 40945 4 36238 3 1457 1455 0.95954883462032 20.330384681951 6158.0027564368 42455.373195238
+315	13598213 46789 4 36238 3 1457 1455 -4.5 2.3306918595987 2.7881728188312 1307.0557876151
+316	13645002 42537 4 36238 3 1457 1455 0.973 11.836475303135 3155.6828619083 9611.1700774347
+317	13687539 45488 4 36238 3 1457 1455 -4.5 2.4897306483495 -3.0017546584267 3869.5908669006
+318	13733027 41269 4 36238 3 1457 1455 -1.5138764620353 26.469170092799 6840.4866384333 54716.042597093
+319	13774296 45913 4 36238 3 1457 1455 -4.5 2.244875981661 9.990791826989 3121.7503156701
+320	13820209 41656 4 36238 3 1457 1455 0.85986743139751 18.325480513915 5224.8018693174 29450.055598365
+321	13861865 46017 4 36238 3 1457 1455 -4.5 2.398640395191 23.584824649491 2627.6846333148
+322	13907882 41752 4 36238 3 1457 1455 0.973 17.572670886153 4824.8322855777 24586.848125448
+323	13949634 45543 4 36238 3 1457 1455 -4.5 2.3476877104794 -0.36248204975018 3164.4857510182
+324	13995177 41508 4 36238 3 1457 1455 0.973 17.30758321598 4813.0663338388 25350.418924589
+325	14036685 46186 4 36238 3 1457 1455 -4.5 2.4607940028307 1.9543144892226 2420.7570138723
+326	14082871 41909 4 36238 3 1457 1455 0.973 14.340632974063 3965.3427011227 16873.445289745
+327	14124780 45850 4 36238 3 1457 1455 -4.5 2.4068197164452 0.049220404904332 3127.9687633512
+328	14170630 41668 4 36238 3 1457 1455 0.96954299615136 14.943870345166 4807.9398268654 25033.408492713
+329	14212298 45783 4 36238 3 1457 1455 -4.5 2.4457220557728 15.992332116349 3224.7240801396
+330	14258081 41648 4 36238 3 1457 1455 0.47983182782752 16.781895012313 4859.5464945384 26359.025487636
+331	14299729 45652 4 36238 3 1457 1455 -4.5 2.5358190054493 8.351546545657 3471.624912642
+332	14345381 41553 4 36238 3 1457 1455 0.86271573895146 18.513406244522 5798.6741255307 36178.71797834
+333	14386934 44757 4 36238 3 1457 1455 -4.5 2.4179056429025 -1.3692074233221 5224.7670208238
+334	14431691 40543 4 36238 3 1457 1455 -0.061194530146641 20.147511784675 6233.2497308251 43625.642011832
+335	14472234 46457 4 36238 3 1457 1455 -4.5 2.4073428105842 6.271148372495 1885.1337443157
+336	14518691 42164 4 36238 3 1457 1455 0.973 11.996639096819 3598.0912289874 13384.854659544
+337	14560855 45062 4 36238 3 1457 1455 -4.5 2.3512025763607 8.3354923380479 3310.3496491565
+338	14605917 41149 4 36238 3 1457 1455 0.7233436537456 17.96009454517 5224.743127451 30026.661286353
+339	14647066 43513 4 36238 3 1457 1455 0 31.156024661519 23360.039282871 433556.19365705
+340	14690579 43308 4 36238 3 1457 1455 0 22.951131836291 18640.780248696 270940.91417173
+341	14733887 43388 4 36238 3 1457 1455 0 30.702079106004 22534.399953686 397477.39239932
+342	14777275 43525 4 36238 3 1457 1455 0 22.543971757816 20990.893133251 339736.82489966
+343	14820800 43376 4 36238 3 1457 1455 0 27.899194972637 21814.904359026 373110.88149567
+344	14864176 43082 4 36238 3 1457 1455 0 29.048779433296 20967.68004336 348062.36601395
+345	14907258 43596 4 36238 3 1457 1455 1.8856562695429 25.294495994255 18912.972042158 273991.34054939
+346	14950854 45659 5 36238 4 1457 1454 -4.5 2.3977884169202 0.071020028057976 3433.4455979644
+347	14996513 41551 5 36238 4 1457 1454 0.78197386178368 19.06139443939 5397.419257186 32884.182942071
+348	15038064 45988 5 36238 4 1457 1454 -4.5 2.2786267941305 -0.099255122237374 2503.5763188125
+349	15084052 41703 5 36238 4 1457 1454 0.90608891498441 13.226894939317 4070.7615020168 18054.578955283
+350	15125755 45735 5 36238 4 1457 1454 -4.5 2.4405604504934 6.7974713189706 3009.5494821761
+351	15171490 41449 5 36238 4 1457 1454 0.19345132468741 19.764847931043 5057.0464363449 29423.575974633
+352	15212939 45574 5 36238 4 1457 1454 -4.5 2.4180306554562 -0.00017933616881205 3793.0934400636
+353	15258513 41273 5 36238 4 1457 1454 0.52426279168627 14.004798233299 5023.3689263171 27803.070777601
+354	15299786 45288 5 36238 4 1457 1454 -4.5 2.4349146918044 2.7715864846999 4101.9929693536
+355	15345074 41091 5 36238 4 1457 1454 0.43166616557078 16.984231649744 5444.3097311345 33434.747904893
+356	15386165 45252 5 36238 4 1457 1454 -4.5 2.3924890294182 -0.0372596794786 3303.7110970671
+357	15431417 41181 5 36238 4 1457 1454 0.973 17.163187591638 4804.3656010072 25031.16591037
+358	15472598 45929 5 36238 4 1457 1454 -4.5 2.3714476514305 -4.3667031740481 3023.5696424091
+359	15518527 41554 5 36238 4 1457 1454 0.973 15.266557008202 4333.0810665307 20104.765836811
+0	15560081 9883 36240 36581 1459 1800 342 1886.5807627574 4056.8551870032 1135663.2262089 3878996248.3429
+1	15569964 9864 36240 36581 1459 1800 342 4686.7071452242 6572.652675261 1921417.7746094 10903422444.505
+2	15579828 9884 36240 36581 1459 1800 342 2660.7449294953 3752.6077445929 1047117.7723909 3233618099.6543
+3	15589712 9873 36240 36581 1459 1800 342 5023.4774155905 6438.3590885607 1999419.5286777 11764834710.95
+4	15599585 9880 36240 36581 1459 1800 342 2353.9044220041 4603.6604646958 1222122.6749929 4506145767.5423
+5	15609465 9881 36240 36581 1459 1800 342 4745.3583941116 6769.6648141815 1931884.8164695 11072444115.641
+6	15619346 9880 36240 36581 1459 1800 342 1343.5080807685 4669.1537497029 1032286.2330136 3440540789.4498
+7	15629226 9877 36240 36581 1459 1800 342 4616.5260630671 6462.2250082626 1851997.8032973 10167047171.292
+8	15639103 9878 36240 36581 1459 1800 342 2283.4877953119 5315.4928702924 1339813.7592132 5551265886.2255
+9	15648981 9889 36240 36581 1459 1800 342 5438.1061749413 6462.3219792494 2028508.2594927 12069984713.001
+10	15658870 10217 36240 36581 1459 1800 342 1125.4325111716 2449.8724598334 559472.97645351 981884827.18432
+11	15669087 10225 36240 36581 1459 1800 342 4358.6343249238 6071.3796224309 1703387.5724847 8567419077.4654
+12	15679312 10214 36240 36581 1459 1800 342 1125.0485796852 3081.0413572334 664273.52545535 1467953080.2977
+13	15689526 10217 36240 36581 1459 1800 342 3891.1656160079 5602.3880308132 1631460.0551264 7885848597.2321
+14	15699743 10225 36240 36581 1459 1800 342 1125.2018794265 5437.854170616 1122946.9047578 4696338682.0672
+15	15709968 10227 36240 36581 1459 1800 342 3891.4575480291 5562.524386817 1645024.2970035 7976913520.9613
+16	15720195 10222 36240 36581 1459 1800 342 1419.8285299115 3221.1842960742 891090.83770246 2413919418.5251
+17	15730417 10229 36240 36581 1459 1800 342 4617.8246414141 5193.4855968451 1650608.5123539 7977253260.1235
+18	15740646 10219 36240 36581 1459 1800 342 1319.4907962377 4932.7680368489 1151663.4869035 4444795136.4039
+19	15750865 10220 36240 36581 1459 1800 342 4616.8352627573 6461.9527825558 1931012.197251 11058959665.758
+20	15761085 10220 36240 36581 1459 1800 342 1808.8314225551 2953.8169165525 781728.37769659 1817857587.2684
+21	15771305 10220 36240 36581 1459 1800 342 5638.2180766377 6568.2879111396 2111212.0710961 13055788239.435
+22	15781525 10211 36240 36581 1459 1800 342 1973.78127229 3072.0245693799 892983.86613016 2367283212.0132
+23	15791736 10215 36240 36581 1459 1800 342 4313.7594864155 6495.0448995318 1913871.7944766 10862110969.261
+24	15801951 10218 36240 36581 1459 1800 342 2938.27091079 5139.2207519174 1441988.5715584 6208939823.5649
+25	15812169 10222 36240 36581 1459 1800 342 5438.0743296484 6461.7099485984 2067702.3493277 12533401452.639
+26	15822391 10218 36240 36581 1459 1800 342 2659.3716451135 7425.8124358349 1544649.4614428 7677239684.8208
+27	15832609 10206 36240 36581 1459 1800 342 2652.1884907099 6266.9413936876 1695972.7161904 8786302974.9633
+28	15842815 10224 36240 36581 1459 1800 342 2760.7923164716 5228.837680718 1324490.9438969 5387348710.1325
+29	15853039 10221 36240 36581 1459 1800 342 4708.0169553747 6427.9397328929 1942840.2688272 11131755414.197
+30	15863260 10219 36240 36581 1459 1800 342 3050.9606894504 4530.3995729356 1323986.6790607 5175100646.7474
+31	15873479 10221 36240 36581 1459 1800 342 5437.9274513081 7647.2566622151 2252475.8018113 14949624206.916
+32	15883700 10218 36240 36581 1459 1800 342 1737.5642664915 4027.2460554274 988062.1310099 2984048123.6479
+33	15893918 10217 36240 36581 1459 1800 342 4653.6270551416 6222.2622257278 1832542.3826534 9886262562.2565
+34	15904135 10223 36240 36581 1459 1800 342 2265.6450428933 4807.4932805613 1244962.0111365 4696954728.7073
+35	15914358 10218 36240 36581 1459 1800 342 5437.7371140337 5997.3697433597 1969436.94976 11350914685.682
+36	15924576 10216 36240 36581 1459 1800 342 934.96780208084 3518.7785685141 696666.43461466 1654835383.3827
+37	15934792 10216 36240 36581 1459 1800 342 5657.1536853418 6438.4276792539 2086927.9358205 12748107782.482
+38	15945008 10224 36240 36581 1459 1800 342 2371.0716411497 4900.1667596982 1207494.2928749 4492779282.782
+39	15955232 10207 36240 36581 1459 1800 342 5992.2582829189 7045.7858531408 2241486.448968 14717178336.781
+40	15965439 10215 36240 36581 1459 1800 342 2043.7097111266 5270.012706643 1196286.2601161 4587704307.8492
+41	15975654 10220 36240 36581 1459 1800 342 4422.1502777305 6428.5087512245 1830667.4480255 9928252986.109
+42	15985874 10223 36240 36581 1459 1800 342 2104.3094610041 4749.9429223684 1077037.8087572 3613469320.9982
+43	15996097 10225 36240 36581 1459 1800 342 5656.1626312349 6428.4430805803 2054487.2626152 12356139912.065
+44	16006322 10219 36240 36581 1459 1800 342 2983.5916440116 5437.8972955573 1565173.3931016 7343208910.235
+45	16016541 10223 36240 36581 1459 1800 342 4745.349360287 6428.4677210572 1901597.1666832 10643665523.927
+46	16026764 10223 36240 36581 1459 1800 342 1381.1879795824 4663.3905389493 1020509.1862446 3460192375.8837
+47	16036987 10220 36240 36581 1459 1800 342 5133.445673931 6300.0607583946 1905786.5768555 10661079456.969
+48	16047207 10222 36240 36581 1459 1800 342 3241.9486479825 5040.4551943963 1454806.9783188 6280191589.8061
+49	16057429 10222 36240 36581 1459 1800 342 5345.4424842681 6461.6607776206 2050338.3606453 12316631315.409
+50	16067651 10215 36240 36581 1459 1800 342 1371.9433465281 3023.6497980694 766014.09975942 1804874994.2318
+51	16077866 10223 36240 36581 1459 1800 342 5739.0463822395 6315.7681043187 2085136.660317 12718321578.92
+52	16088089 10167 36240 36581 1459 1800 342 1142.6367934443 3208.1464660196 644472.29105833 1311034547.3788
+53	16098256 10228 36240 36581 1459 1800 342 4620.0455985999 6372.2441058347 1885173.824838 10462909467.095
+54	16108484 10233 36240 36581 1459 1800 342 1945.5637575589 4132.5256444357 953080.4095663 2783959364.6834
+55	16118717 10215 36240 36581 1459 1800 342 4699.417166767 6278.1663923627 1749921.1785381 9017391429.331
+56	16128932 10213 36240 36581 1459 1800 342 1128.8789951543 3516.7221590305 620385.79994229 1304651514.6428
+57	16139145 10219 36240 36581 1459 1800 342 4237.0375625445 5787.1927481495 1677831.5922184 8302785530.2343
+58	16149364 10222 36240 36581 1459 1800 342 2932.0316521365 4131.4440671559 1145861.80216 3884469460.0377
+59	16159586 10230 36240 36581 1459 1800 342 4316.0905711652 5859.6333478105 1789349.444599 9413195217.8564
+60	16169816 10221 36240 36581 1459 1800 342 2403.8509038772 5117.7482217101 1430502.0975937 6200741947.4939
+61	16180037 10222 36240 36581 1459 1800 342 5136.4488636595 6462.2941003045 2032267.9662258 12131198541.433
+62	16190259 10228 36240 36581 1459 1800 342 4230.2584316301 5500.85 1714757.2953822 8629118730.6993
+63	16200487 10202 36240 36581 1459 1800 342 4833.3512953135 6461.9849097544 2004249.6481371 11841893239.164
+64	16210689 10219 36240 36581 1459 1800 342 2921.9065668258 4384.4377103699 1222411.9291551 4420735229.1975
+65	16220908 10212 36240 36581 1459 1800 342 5086.1158347578 6927.145447802 2098613.1523075 12991384702.842
+66	16231120 10251 36239 36581 1458 1800 343 1139.231349484 2791.6468438429 619277.89670246 1199879773.2665
+67	16241371 10258 36239 36581 1458 1800 343 4616.6050403437 6319.4121487047 1939068.9993539 11077855092.915
+68	16251629 10248 36239 36581 1458 1800 343 1328.8551098379 3276.4944490211 736201.39136264 1672250106.3028
+69	16261877 10247 36239 36581 1458 1800 343 5484.4177926649 6018.8939381705 1989472.0272765 11546793913.59
+70	16272124 10248 36239 36581 1458 1800 343 1167.2235191244 2930.8708211839 654168.08626659 1326958568.0555
+71	16282372 10232 36239 36581 1458 1800 343 5581.7971922749 6187.6256165612 2004515.6338866 11728195270.061
+72	16292604 10250 36239 36581 1458 1800 343 1388.7428271818 3815.3601265303 1004192.3431635 3119677389.2769
+73	16302854 10249 36239 36581 1458 1800 343 5872.7486977209 6892.0479495602 2187010.8298731 13968962076.625
+74	16313103 10253 36239 36581 1458 1800 343 2135.8779183657 5440.4140606451 1345076.3321227 5659275940.9121
+75	16323356 10259 36239 36581 1458 1800 343 4419.8418247673 6299.9268563792 1879756.2690767 10383238272.488
+76	16333615 10258 36239 36581 1458 1800 343 2266.0661854379 4036.9542872747 1146100.6284416 3900529932.1922
+77	16343873 10262 36239 36581 1458 1800 343 5437.72404804 6441.7258968475 2030684.1538148 12047085010.97
+78	16354135 10255 36239 36581 1458 1800 343 1966.7549293261 3363.3595962172 892164.81109925 2376457531.3658
+79	16364390 10254 36239 36581 1458 1800 343 5026.6430484709 6502.9282992711 2065743.5688129 12497399654.947
+80	16374644 10252 36239 36581 1458 1800 343 1381.9768852321 4890.2999227987 1039763.5633194 3673072888.1093
+81	16384896 10255 36239 36581 1458 1800 343 4617.4076266246 6462.3210494848 1877292.5084085 10432319830.633
+82	16395151 10250 36239 36581 1458 1800 343 2763.5907354677 5434.6993333949 1343933.9717702 5557941492.6937
+83	16405401 10251 36239 36581 1458 1800 343 4327.6984202603 5812.4153980775 1748581.7460465 8960653304.5818
+84	16415652 10244 36239 36581 1458 1800 343 1134.4393029353 3385.9548039377 688661.71049393 1555080881.8469
+85	16425896 10249 36239 36581 1458 1800 343 4325.2223709481 5708.0422232821 1673460.9383045 8205168118.7059
+86	16436145 10238 36239 36581 1458 1800 343 1572.3579045363 3199.8578707423 874887.18362014 2308567020.5568
+87	16446383 10243 36239 36581 1458 1800 343 4620.1399024444 5708.4823207491 1783903.8380139 9316319671.8925
+88	16456626 10254 36239 36581 1458 1800 343 2077.9366363414 4664.9658133529 1304611.1809548 5186563119.6227
+89	16466880 10252 36239 36581 1458 1800 343 4522.2041422049 6661.9294341525 2020716.7534202 12040656530.327
+90	16477132 10255 36239 36581 1458 1800 343 1128.202441399 2608.5710859433 544845.88128528 910051559.95038
+91	16487387 10256 36239 36581 1458 1800 343 4358.1596531542 5984.727450018 1766314.6782846 9195229868.2748
+92	16497643 10250 36239 36581 1458 1800 343 1962.1005068252 5315.8629662654 1314229.0632007 5397945549.2494
+93	16507893 10249 36239 36581 1458 1800 343 5440.9638211451 6428.3623483718 2006678.8900336 11763286177.86
+94	16518142 10251 36239 36581 1458 1800 343 2685.288851763 3587.7458065617 1079497.352463 3429418484.4545
+95	16528393 10245 36239 36581 1458 1800 343 4824.1718925624 6432.0106920591 1898680.6832676 10572789709.033
+96	16538638 10249 36239 36581 1458 1800 343 1640.4323043637 3993.6244092092 982499.26184581 3009563508.3599
+97	16548887 10248 36239 36581 1458 1800 343 4465.587417002 6174.1609467598 1794411.9936394 9490971642.4708
+98	16559135 10254 36239 36581 1458 1800 343 2921.6553590146 4509.1891163276 1242362.9223985 4585528231.6096
+99	16569389 10244 36239 36581 1458 1800 343 5535.0846031293 7045.5369434646 2165899.7297266 13733469187.313
+100	16579633 10593 36239 36581 1458 1800 343 1142.366976642 2764.5960045921 573219.12171101 1041365905.6449
+101	16590226 10599 36239 36581 1458 1800 343 4621.4952395282 5922.2448653825 1833855.2021168 9837360767.3307
+102	16600825 10595 36239 36581 1458 1800 343 1125.4349501119 4189.3969733676 954950.3261388 3076841632.0765
+103	16611420 10598 36239 36581 1458 1800 343 3891.0336428018 6107.5284656139 1655265.9847666 8094877790.3721
+104	16622018 10584 36239 36581 1458 1800 343 2933.8694407366 4509.7066869477 1370198.6846514 5533130087.0693
+105	16632602 10606 36239 36581 1458 1800 343 5243.5526481838 7266.4034305532 2170428.9607489 13857261737.285
+106	16643208 10579 36239 36581 1458 1800 343 2323.1445186011 4662.6595602383 1104541.6713314 3736503544.6699
+107	16653787 10593 36239 36581 1458 1800 343 4698.2839855169 6462.1317935336 1888173.5963205 10502599607.05
+108	16664380 10592 36239 36581 1458 1800 343 3028.5074003205 4452.1467756968 1279205.3752394 4815464798.3311
+109	16674972 10607 36239 36581 1458 1800 343 5336.7293891802 7406.8899146532 2138967.4570083 13478706803.546
+110	16685579 10593 36239 36581 1458 1800 343 3299.2175296703 4576.3995352865 1326253.3524881 5181808029.1856
+111	16696172 10589 36239 36581 1458 1800 343 4724.1518357596 6985.2478487458 2090650.8414703 12866579220.191
+112	16706761 10580 36239 36581 1458 1800 343 3542.1893765314 5581.6736318636 1605901.4946406 7609899085.979
+113	16717341 10594 36239 36581 1458 1800 343 5400.6896972843 6707.4041625171 1983551.3883992 11503897520.09
+114	16727935 10586 36239 36581 1458 1800 343 2602.1081143331 3503.6286282433 1057264.7815861 3287112495.6817
+115	16738521 10595 36239 36581 1458 1800 343 4608.3320169127 6046.3146810105 1865270.7016995 10193793161.974
+116	16749116 10595 36239 36581 1458 1800 343 1324.2704367086 4370.177622086 848209.46923085 2413284633.9367
+117	16759711 10597 36239 36581 1458 1800 343 5133.1185907369 6402.8066759288 1884082.7832415 10387432212.191
+118	16770308 10598 36239 36581 1458 1800 343 1261.4212682864 4811.1947506657 1003844.1176632 3436953226.9914
+119	16780906 10602 36239 36581 1458 1800 343 4617.5436441608 6462.2509789755 1870394.4427675 10349333976.652
+120	16791508 10585 36239 36581 1458 1800 343 2183.2381742181 4519.0530803626 1180281.5184484 4312472778.8877
+121	16802093 10594 36239 36581 1458 1800 343 4337.243313362 6303.3672607039 1884824.9582404 10510116047.501
+122	16812687 10596 36239 36581 1458 1800 343 2761.4588322419 5281.2364784928 1516776.858432 6903057755.3825
+123	16823283 10587 36239 36581 1458 1800 343 4983.6344703277 6428.4123510696 1987021.0005089 11559912776.043
+124	16833870 10585 36239 36581 1458 1800 343 2647.1907595084 5418.3667932868 1451152.2091579 6414143538.6144
+125	16844455 10598 36239 36581 1458 1800 343 5047.687765356 6427.5149617015 2001034.3008558 11707711377.588
+126	16855053 10596 36239 36581 1458 1800 343 2996.9477759514 4509.6960254668 1344406.9629132 5319975901.6201
+127	16865649 10604 36239 36581 1458 1800 343 5245.2245907796 7375.4687616354 2265521.8746297 15097406614.016
+128	16876253 10606 36239 36581 1458 1800 343 2760.1103807726 3291.4099014709 1021548.6213666 3047760816.0079
+129	16886859 10606 36239 36581 1458 1800 343 4317.3929442155 6576.1567065879 1857303.1231484 10208733465.541
+130	16897465 10592 36239 36581 1458 1800 343 1921.6417228898 4386.8873881134 963499.01559131 2929253920.0199
+131	16908057 10593 36239 36581 1458 1800 343 5438.2223561337 6435.7040366477 2042613.3253497 12187438696.51
+132	16918650 10601 36239 36581 1458 1800 343 1591.0237170735 4176.6108319945 1041593.8135103 3311660563.5474
+133	16929251 10600 36239 36581 1458 1800 343 4744.5280752378 6466.2626337532 1840583.9339351 9948415575.774
+134	16939851 10588 36239 36581 1458 1800 343 3329.0817186817 4509.5523760217 1343198.4875889 5297404900.0183
+135	16950439 10578 36239 36581 1458 1800 343 4429.3488564793 6596.7246561987 1921153.8666894 10898018948.905
+136	16961017 10604 36239 36581 1458 1800 343 3024.7028976853 4754.837527601 1312776.4025213 5133366738.8599
+137	16971621 10599 36239 36581 1458 1800 343 4790.2168745675 6462.0020896348 1991666.330868 11680515459.969
+138	16982220 10603 36239 36581 1458 1800 343 981.80322423549 2803.4297316934 586872.36675134 1103220575.8951
+139	16992823 10587 36239 36581 1458 1800 343 5213.884786293 5967.0545511692 1944682.2522289 11042710005.854
+140	17003410 10584 36239 36581 1458 1800 343 1884.0417839451 3996.9239260275 1045069.1259723 3291013420.1367
+141	17013994 10602 36239 36581 1458 1800 343 4684.0032988081 6177.3437357787 1935370.9034868 10969406657.038
+142	17024596 10605 36239 36581 1458 1800 343 2290.2138057508 4354.3056490736 1180708.6306405 4182556399.8944
+143	17035201 10588 36239 36581 1458 1800 343 4829.0295103234 6363.6197298394 1954635.4692189 11206364755.172
+144	17045789 10540 36240 36581 1459 1800 342 0 24.801432132504 5842.4355611964 110827.19505756
+145	17056329 10279 36240 36581 1459 1800 342 0 23.290933922517 4288.6315323332 65358.599636938
+146	17066608 10545 36240 36581 1459 1800 342 0 28.169713359459 5253.0550474063 91911.37713832
+147	17077153 10566 36240 36581 1459 1800 342 4.1079415888457 25.007758340153 5982.3598699411 116434.88286941
+148	17087719 10526 36240 36581 1459 1800 342 0 20.991630783651 4197.415885176 58176.940075214
+149	17098245 10460 36240 36581 1459 1800 342 0 20.706004196306 5180.4513479642 89001.902488036
+150	17108705 10559 36240 36581 1459 1800 342 3.511846566119 30.140058807449 5906.7705932836 120961.62764446
+151	17119264 10566 36240 36581 1459 1800 342 3.7876894378557 31.708016602504 7691.7338320193 198155.63107352
+152	17129830 10551 36240 36581 1459 1800 342 0 23.131293605957 5912.9088797698 116212.11735063
+153	17140381 10565 36240 36581 1459 1800 342 6.5803312979262 23.488397247459 5780.5725816469 108671.14754344
+154	17150946 10568 36240 36581 1459 1800 342 2.5666446140705 10.05902779425 3131.7338344051 29541.899927887
+155	17161514 10538 36240 36581 1459 1800 342 0 22.882695094391 4492.8973094597 66341.551189095
+156	17172052 10458 36240 36581 1459 1800 342 0 30.767529761729 5149.4771855987 93283.593686029
+157	17182510 10433 36240 36581 1459 1800 342 0 28.682747418264 6474.2201623948 148483.10423859
+158	17192943 10547 36240 36581 1459 1800 342 0 29.664426279111 6243.6741639221 128803.72589899
+159	17203490 10555 36240 36581 1459 1800 342 3.1218922091435 24.5937577127 5185.6255124822 88034.436751147
+160	17214045 10561 36240 36581 1459 1800 342 3.5598916547703 22.338865163987 4852.9331504925 77257.534529235
+161	17224606 10532 36240 36581 1459 1800 342 0 16.647946198772 3477.7808439782 38030.485958994
+162	17235138 10577 36240 36581 1459 1800 342 6.0305349886753 13.067943975845 3914.866440044 46286.300236312
+163	17245715 10554 36240 36581 1459 1800 342 3.8643738640125 24.119029695766 4344.5297333889 60211.355208595
+164	17256269 10570 36240 36581 1459 1800 342 3.4585242618146 27.144609771312 5869.1420266995 110708.47848634
+165	17266839 10550 36240 36581 1459 1800 342 3.7234798942224 28.33631208652 4889.2029318774 79581.408340866
+166	17277389 10568 36240 36581 1459 1800 342 5.5958788482996 31.018322452155 5693.0323969644 103332.24695706
+167	17287957 10538 36240 36581 1459 1800 342 0 22.989094380223 5151.5773504683 84479.24146694
+168	17298495 10556 36240 36581 1459 1800 342 3.7560769514362 23.4107771611 5129.7935612447 86414.035615158
+169	17309051 10552 36240 36581 1459 1800 342 0 15.999618509274 4550.7525869301 64384.055401147
+170	17319603 10524 36240 36581 1459 1800 342 0 26.448077518281 5287.6282533228 90985.446316219
+171	17330127 10545 36240 36581 1459 1800 342 0 18.723663981396 5255.7392390744 87235.358998742
+172	17340672 10566 36240 36581 1459 1800 342 3.4994571063001 21.908528977259 5386.3024728544 94682.18908114
+173	17351238 10387 36240 36581 1459 1800 342 0 31.463029977286 4928.0765461005 91845.278222586
+174	17361625 10527 36240 36581 1459 1800 342 0 31.394902148809 5729.8741523391 112002.83370143
+175	17372152 10559 36240 36581 1459 1800 342 3.8121268433956 32.091302433379 5161.8861586774 87983.841133745
+176	17382711 10563 36240 36581 1459 1800 342 4.9378163843427 19.575527172476 4059.1476997039 53560.817155192
+177	17393274 10598 36239 36581 1458 1800 343 3.1180552417877 19.620291164699 4046.4247695265 51469.273536048
+178	17403872 10593 36239 36581 1458 1800 343 0.004224397978888 13.123373853773 3955.8682401117 47861.577775352
+179	17414465 10590 36239 36581 1458 1800 343 0 11.678530601182 3830.2248322851 43603.418754498
+180	17425055 10591 36239 36581 1458 1800 343 2.971798973188 19.756616327879 3991.1370348353 49334.061490764
+181	17435646 10577 36239 36581 1458 1800 343 5.533548657779 22.394166164521 5466.5952791047 95519.309889388
+182	17446223 10190 36239 36581 1458 1800 343 0 20.167084866354 3551.2759891162 43944.292571138
+183	17456413 10566 36239 36581 1458 1800 343 0 20.557598112294 3874.7513074274 46271.758401949
+184	17466979 10586 36239 36581 1458 1800 343 0 19.535465572725 5284.418309237 88535.951497803
+185	17477565 10261 36239 36581 1458 1800 343 0 36.103620131157 6259.9579003142 149105.85853764
+186	17487826 10540 36239 36581 1458 1800 343 0 25.888556199162 4654.4103026202 71756.118849457
+187	17498366 10590 36239 36581 1458 1800 343 4.7141993967404 16.629225457733 3925.4253568118 48994.741408283
+188	17508956 10591 36239 36581 1458 1800 343 0 32.057203299558 6259.2388960275 131880.81591136
+189	17519547 10587 36239 36581 1458 1800 343 3.0648796639106 19.208949260896 4642.5105964756 69499.029172657
+190	17530134 10597 36239 36581 1458 1800 343 5.6731212330797 25.102047123398 4782.7484245717 74049.669972402
+191	17540731 10606 36239 36581 1458 1800 343 3.3547234423572 13.999335083014 3809.6424820157 44277.2889222
+192	17551337 10556 36239 36581 1458 1800 343 0 24.688499107026 6731.6611349703 146410.77442581
+193	17561893 10595 36239 36581 1458 1800 343 3.4359477965859 21.157170201759 4582.0022617023 68500.477850624
+194	17572488 10552 36239 36581 1458 1800 343 0 19.610280546748 4290.1313112476 58671.452439945
+195	17583040 10589 36239 36581 1458 1800 343 0.057846137411763 28.138139171248 6975.46990172 160647.76536527
+196	17593629 10592 36239 36581 1458 1800 343 6.2563414634793 30.335242531599 5726.6341703419 104722.79897492
+197	17604221 10597 36239 36581 1458 1800 343 4.4989403653429 15.207212343381 4204.3069900495 55320.625808573
+198	17614818 10603 36239 36581 1458 1800 343 3.8553021505043 33.872556505637 6183.6622784539 126664.25943114
+199	17625421 10581 36239 36581 1458 1800 343 5.6567192302678 28.878386902562 5257.1159700555 94144.704410592
+200	17636002 10591 36239 36581 1458 1800 343 3.3962514770732 26.276174835254 5272.1336030657 89648.164040496
+201	17646593 10530 36239 36581 1458 1800 343 0 13.562607468269 3586.7795383496 40607.477217275
+202	17657123 10601 36239 36581 1458 1800 343 3.8887420706868e-05 18.038002503455 4622.1226870702 67908.271760932
+203	17667724 10532 36239 36581 1458 1800 343 0 20.614797953709 5151.7244415469 86358.402183144
+204	17678256 10596 36239 36581 1458 1800 343 6.0395642932687 21.428585137239 5401.1845932517 93740.731201303
+205	17688852 10556 36239 36581 1458 1800 343 0 27.330670777656 5059.2509947296 85512.960981309
+206	17699408 10599 36239 36581 1458 1800 343 6.0904632932191 32.771718820905 5428.7768761546 98713.460513791
+207	17710007 10601 36239 36581 1458 1800 343 2.6622828416863 16.985685346495 4501.0825845609 64001.727259879
+208	17720608 10601 36239 36581 1458 1800 343 4.0829351673641 23.421305947317 4764.7976719973 74166.981043058
+209	17731209 11107 36240 36581 1459 1800 342 -4.5 2.2482362070517 -11.896875047147 796.27871834207
+210	17742316 10017 36240 36581 1459 1800 342 0.87300956686388 16.375236254736 1279.4926529038 8146.9792451407
+211	17752333 10729 36240 36581 1459 1800 342 -4.5 2.4175727153616 8.7679278740945 816.06792356195
+212	17763062 9885 36240 36581 1459 1800 342 0.973 14.867316143784 1078.8424064584 5565.7535789534
+213	17772947 10688 36240 36581 1459 1800 342 -4.5 2.3788044337207 7.3082506391231 1457.7372273208
+214	17783635 9749 36240 36581 1459 1800 342 0.8513032551348 18.876377754372 1621.471208561 12950.919737611
+215	17793384 11247 36240 36581 1459 1800 342 -4.5 2.2614729583287 15.764305173121 370.8878959409
+216	17804631 10273 36240 36581 1459 1800 342 0.908604415589 16.984343609637 1169.3735018844 6234.766375264
+217	17814904 11118 36240 36581 1459 1800 342 -4.5 2.2585054780054 2.7711611877752 604.25809911284
+218	17826022 9922 36240 36581 1459 1800 342 0.82336744872317 12.940993909696 945.81503540716 4356.8054699765
+219	17835944 10942 36240 36581 1459 1800 342 -4.5 2.3061878959835 7.7882084313646 789.06528029363
+220	17846886 10070 36240 36581 1459 1800 342 0.973 12.992621102601 1188.3846846469 6416.9311196562
+221	17856956 11105 36240 36581 1459 1800 342 -4.5 2.259552220914 0.86829630797347 745.86369784396
+222	17868061 10154 36240 36581 1459 1800 342 0.973 17.821414582267 1340.6166609303 8297.3992869768
+223	17878215 11171 36240 36581 1459 1800 342 -4.5 2.2621593657345 -14.040188826495 591.27234516323
+224	17889386 10228 36240 36581 1459 1800 342 -0.90558625144259 20.16352662953 1578.0213603183 10216.66502161
+225	17899614 10982 36240 36581 1459 1800 342 -4.5 2.3275820657541 1.7793765237033 940.19383241969
+226	17910596 10087 36240 36581 1459 1800 342 0.66336733320038 14.206933550211 1362.4546012915 8119.811556019
+227	17920683 11049 36240 36581 1459 1800 342 -4.5 2.3415353192273 16.53848118956 804.76376080331
+228	17931732 10123 36240 36581 1459 1800 342 0.973 14.66651240066 1330.7964935467 7775.3624450611
+229	17941855 11265 36240 36581 1459 1800 342 -4.2298735772966 2.3891764109652 2.0191621411413 367.38282760943
+230	17953120 10206 36240 36581 1459 1800 342 0.973 7.2150455465553 712.18025292329 2076.745627549
+231	17963326 11003 36240 36581 1459 1800 342 -4.5 2.3002269483963 8.5113323142411 942.31887941889
+232	17974329 9985 36240 36581 1459 1800 342 0.973 13.97210613668 1164.9052805891 6372.0980388006
+233	17984314 10806 36240 36581 1459 1800 342 -4.5 2.3854342976329 -12.987837962679 1259.753474221
+234	17995120 9827 36240 36581 1459 1800 342 0.973 18.702622387725 1408.6238302934 9732.8277999606
+235	18004947 11048 36240 36581 1459 1800 342 -4.5 2.3296560110152 15.628787798474 624.67797035659
+236	18015995 10105 36240 36581 1459 1800 342 0.58431387981279 18.149215043522 1402.63342734 8518.3535070032
+237	18026100 10956 36240 36581 1459 1800 342 -4.5 2.4223572590505 -9.8760254063389 1079.874917254
+238	18037056 9966 36240 36581 1459 1800 342 0.49484792392356 18.250463941822 1549.420018785 11303.335709323
+239	18047022 11262 36240 36581 1459 1800 342 -4.5 2.170148872768 -3.299374637059 420.17557728897
+240	18058284 10300 36240 36581 1459 1800 342 0.973 15.14426319843 980.61593698364 4111.170624593
+241	18068584 11101 36240 36581 1459 1800 342 -4.5 2.3328351676674 -8.3801637969045 805.18247538468
+242	18079685 10093 36240 36581 1459 1800 342 0.973 12.68923201872 1082.0162055759 5143.2169710462
+243	18089778 11227 36240 36581 1459 1800 342 -4.5 2.2141730105468 0.083322700127027 380.37623560339
+244	18101005 10229 36240 36581 1459 1800 342 0.973 9.3306313878188 741.99919696445 2275.0692508889
+245	18111234 11101 36240 36581 1459 1800 342 -4.5 2.255875454403 2.5535456931696 537.31398146057
+246	18122335 10103 36240 36581 1459 1800 342 0.973 8.4696544900597 871.62303403043 3342.0168490599
+247	18132438 10940 36240 36581 1459 1800 342 -4.5 2.2677061299863 -3.8325598837231 977.51294742514
+248	18143378 9878 36240 36581 1459 1800 342 0.973 13.113755899338 1134.0946788655 6098.1909121875
+249	18153256 11102 36240 36581 1459 1800 342 -4.5 2.2387658681837 6.9848828680853 694.89826929395
+250	18164358 10172 36240 36581 1459 1800 342 0.973 15.78209622799 1287.7202099886 7701.4570166798
+251	18174530 10948 36240 36581 1459 1800 342 -4.5 2.3530018830136 -0.049729620385914 1000.5596408385
+252	18185478 10043 36240 36581 1459 1800 342 0.973 17.28358861928 1245.240341161 7408.7404690353
+253	18195521 11249 36240 36581 1459 1800 342 -4.5 2.2789310080698 12.586674973641 373.54184948312
+254	18206770 10285 36240 36581 1459 1800 342 0.973 18.725883053898 1136.7535246989 6740.3403491725
+255	18217055 11134 36240 36581 1459 1800 342 -4.5 2.5058215355221 -8.9207633281122 592.29354545587
+256	18228189 10077 36240 36581 1459 1800 342 0.93845397902141 14.367301869853 1034.1011811948 4993.9308643434
+257	18238266 11089 36240 36581 1459 1800 342 -4.5 2.2795218932605 5.3514015217408 783.08706598681
+258	18249355 10009 36240 36581 1459 1800 342 0.973 14.210482726578 1199.4653627066 6512.3130759527
+259	18259364 10934 36240 36581 1459 1800 342 -4.5 2.2939533681329 6.7803727261849 974.92907039337
+260	18270298 9962 36240 36581 1459 1800 342 0.973 9.9455113336693 1166.3629569042 6178.6422191041
+261	18280260 10939 36240 36581 1459 1800 342 -4.5 2.2866557282722 -0.47519871407714 951.52064016304
+262	18291199 10047 36240 36581 1459 1800 342 0.973 15.993567055096 1279.3143334506 7829.975017849
+263	18301246 11237 36240 36581 1459 1800 342 -4.5 2.1519725810573 -0.5324323050959 402.0157198669
+264	18312483 10284 36240 36581 1459 1800 342 0.973 11.509326094273 962.71595992697 3816.4925764492
+265	18322767 11068 36240 36581 1459 1800 342 -4.5 2.3735736460006 1.3986944741754 776.44232654849
+266	18333835 9989 36240 36581 1459 1800 342 0.83479061095694 12.881763090906 1222.3897133953 6995.0185810802
+267	18343824 10701 36240 36581 1459 1800 342 -4.5 2.2727359680179 9.9518968237575 1159.8103790123
+268	18354525 9739 36240 36581 1459 1800 342 0.32706731722754 19.385578806599 1435.6592892485 10326.463321497
+269	18364264 10889 36240 36581 1459 1800 342 -4.5 2.4399480714323 6.2354187018329 1151.3360231107
+270	18375153 9902 36240 36581 1459 1800 342 0.973 20.090933779849 1557.8816868912 11713.577495604
+271	18385055 11101 36240 36581 1459 1800 342 -4.5 2.1836591099575 -4.6151571690293 706.2934929576
+272	18396156 10144 36240 36581 1459 1800 342 0.59803131955953 20.398222934285 1148.4684700818 6661.1393883479
+273	18406300 11175 36239 36581 1458 1800 343 -4.5 2.4180191249587 -8.6896238129075 692.90196987282
+274	18417475 10127 36239 36581 1458 1800 343 0.973 12.551626721742 962.78474171569 4386.7061988764
+275	18427602 11160 36239 36581 1458 1800 343 -4.5 2.3482476760773 -7.3165063937683 729.48719821446
+276	18438762 10104 36239 36581 1458 1800 343 0.973 12.074205324662 947.41134263834 4102.6315640383
+277	18448866 11162 36239 36581 1458 1800 343 -4.5 2.2389722708007 -0.064846041386478 730.55802354752
+278	18460028 10109 36239 36581 1458 1800 343 0.973 8.1350769357252 930.9715406109 3811.164498022
+279	18470137 11402 36239 36581 1458 1800 343 -4.4885029077101 2.3663494308413 0.039817936783654 207.98153698547
+280	18481539 10427 36239 36581 1458 1800 343 0.973 7.6866475805902 692.9087216015 1749.3293934543
+281	18491966 11192 36239 36581 1458 1800 343 -4.5 2.3258091182471 -7.4028931194698 555.25189711839
+282	18503158 10168 36239 36581 1458 1800 343 0.973 11.357028327379 873.57690897699 3348.0489401499
+283	18513326 11177 36239 36581 1458 1800 343 -4.5 2.3112389050773 0.92488863748065 652.17981968631
+284	18524503 10155 36239 36581 1458 1800 343 0.9642230328523 14.504250001044 1165.0405770846 6249.8166563036
+285	18534658 10753 36239 36581 1458 1800 343 -4.4945104880026 2.4581307186023 2.5449167672557 552.16836739859
+286	18545411 9715 36239 36581 1458 1800 343 0.973 10.994371428202 849.29608796063 3317.4389362815
+287	18555126 11160 36239 36581 1458 1800 343 -4.5 2.3182228258229 -2.5960716977344 614.19269383942
+288	18566286 10160 36239 36581 1458 1800 343 0.973 11.719807132685 884.47469814143 3570.7842061186
+289	18576446 11203 36239 36581 1458 1800 343 -4.5 2.1244082409842 7.3356649007727 564.76236451653
+290	18587649 10220 36239 36581 1458 1800 343 0.70290996390432 11.817549175276 1092.8750489314 5390.7237175629
+291	18597869 10517 36239 36581 1458 1800 343 -4.5 2.2801945467617 -6.3848354101833 1232.1337357551
+292	18608386 9740 36239 36581 1458 1800 343 0.62590430429657 26.067055423402 1785.828000714 16646.602800324
+293	18618126 11105 36239 36581 1458 1800 343 -4.5 2.3339627341437 -15.600401592764 722.19601962877
+294	18629231 10095 36239 36581 1458 1800 343 0.973 11.693366610332 1004.3232849818 4507.5862274322
+295	18639326 11336 36239 36581 1458 1800 343 -4.4993482297612 2.1954574350594 -0.015891704529057 340.80126959739
+296	18650662 10297 36239 36581 1458 1800 343 0.973 9.7448288937237 781.14572123513 2521.6749639631
+297	18660959 10947 36239 36581 1458 1800 343 -4.5 2.3147658406198 -0.076324029974634 1146.8723367347
+298	18671906 9961 36239 36581 1458 1800 343 0.60429769135345 20.013497002059 1634.6976347586 12853.512402366
+299	18681867 11262 36239 36581 1458 1800 343 -4.5 2.3974798258673 7.2100682551809 531.96433223309
+300	18693129 10238 36239 36581 1458 1800 343 0.973 11.623513540445 971.18374122071 4076.6705630579
+301	18703367 11205 36239 36581 1458 1800 343 -4.5 2.246056498827 -0.0099881691019981 605.41924443244
+302	18714572 10239 36239 36581 1458 1800 343 0.973 16.851351837226 1024.0421623052 4971.9492080751
+303	18724811 11114 36239 36581 1458 1800 343 -4.5 2.3829911083961 -0.18699426899937 734.49392906622
+304	18735925 10031 36239 36581 1458 1800 343 0.973 8.9944393020565 930.56159218739 3904.263272433
+305	18745956 11144 36239 36581 1458 1800 343 -4.5 2.2611659166031 -14.283390003826 784.20825247696
+306	18757100 10129 36239 36581 1458 1800 343 0.63143294772701 15.794767228034 1422.6619417231 9195.6404340393
+307	18767229 11229 36239 36581 1458 1800 343 -4.5 2.3999050658569 -10.572156346198 584.07682973122
+308	18778458 10224 36239 36581 1458 1800 343 0.973 12.588150473867 968.57907761745 4459.7147631929
+309	18788682 11139 36239 36581 1458 1800 343 -4.5 2.3850179863675 -2.2081382450566 654.97653013892
+310	18799821 10131 36239 36581 1458 1800 343 0.973 11.747203852687 967.72264294545 4369.9654219496
+311	18809952 11074 36239 36581 1458 1800 343 -4.5 2.3615264826594 -7.7107699309197 904.3145701667
+312	18821026 10197 36239 36581 1458 1800 343 0.973 17.586542156446 1560.17041169 10561.277348073
+313	18831223 11040 36239 36581 1458 1800 343 -4.5 2.3472718437901 -6.0677519686488 752.89636394109
+314	18842263 10076 36239 36581 1458 1800 343 0.38194290815907 20.321727950509 1250.6576251986 7950.6634487152
+315	18852339 11264 36239 36581 1458 1800 343 -4.5 2.2758215615503 1.8938725679755 447.83583239333
+316	18863603 10313 36239 36581 1458 1800 343 0.973 9.3223968597566 864.860848622 3238.4363097985
+317	18873916 10976 36239 36581 1458 1800 343 -4.5 2.4018580400362 -2.7281374238987 1078.1785828958
+318	18884892 10039 36239 36581 1458 1800 343 0.71912267921349 21.174564677049 1562.3011930053 12445.422499058
+319	18894931 11159 36239 36581 1458 1800 343 -4.5 2.3694374500285 -7.4484764935915 716.13178061815
+320	18906090 10187 36239 36581 1458 1800 343 0.973 18.377110634348 1204.0258629069 7404.1598297587
+321	18916277 11353 36239 36581 1458 1800 343 -4.5 2.2064338963246 -5.3099995155707 375.71877926259
+322	18927630 10358 36239 36581 1458 1800 343 0.973 12.327485254017 951.9207628171 3691.4327135878
+323	18937988 10962 36239 36581 1458 1800 343 -4.5 2.4204254823877 -5.0811840400244 1003.2421304776
+324	18948950 9859 36239 36581 1458 1800 343 0.973 9.1229975790595 1001.9478745307 4532.466882372
+325	18958809 11258 36239 36581 1458 1800 343 -4.5 2.2680786308253 0.30853428852033 524.24681011719
+326	18970067 10262 36239 36581 1458 1800 343 0.973 11.524613040733 944.85533167962 3829.2907301586
+327	18980329 11130 36239 36581 1458 1800 343 -4.5 2.3784598966828 0.24767070036852 565.42329395206
+328	18991459 10125 36239 36581 1458 1800 343 0.93708942203246 12.254282009023 1024.9887737194 4496.22620263
+329	19001584 11189 36239 36581 1458 1800 343 -4.5 2.2383132132725 -8.0698982092703 622.42906624801
+330	19012773 10212 36239 36581 1458 1800 343 0.54570851460533 12.52853423373 1103.0287845604 5294.3379451714
+331	19022985 10976 36239 36581 1458 1800 343 -4.5 2.2854003052018 -3.1606310180576 896.23468164032
+332	19033961 9905 36239 36581 1458 1800 343 0.973 17.039372972211 1230.7887756866 7448.6522099335
+333	19043866 10916 36239 36581 1458 1800 343 -4.5 2.3215369442059 4.6061165067677 1264.9064608461
+334	19054782 9982 36239 36581 1458 1800 343 0.973 20.882590891007 1509.4387283317 10821.821411256
+335	19064764 11274 36239 36581 1458 1800 343 -4.5 2.3531033698679 -13.534347582281 459.4584740109
+336	19076038 10236 36239 36581 1458 1800 343 0.973 9.8474287571558 867.99621706596 3072.3944792885
+337	19086274 11035 36239 36581 1458 1800 343 -4.5 2.3809920497891 -7.4850563228235 1001.0415846702
+338	19097309 10004 36239 36581 1458 1800 343 0.973 14.118555940645 1225.2497617802 7233.0606246836
+339	19107313 10582 36239 36581 1458 1800 343 0 22.652135940363 4649.8069362793 70191.532664781
+340	19117895 10499 36239 36581 1458 1800 343 0 18.356980999386 4422.9194836854 63471.742079524
+341	19128394 10596 36239 36581 1458 1800 343 3.667281661388 30.697968858986 6441.1170510636 139125.74753729
+342	19138990 10582 36239 36581 1458 1800 343 0 22.543498070681 5372.0836670825 95694.001564815
+343	19149572 10577 36239 36581 1458 1800 343 3.8628938120127 17.213396962444 4186.2752715913 53992.440823284
+344	19160149 10589 36239 36581 1458 1800 343 6.3561050401916 23.235997984935 5582.5379170348 102546.6641869
+345	19170738 10595 36239 36581 1458 1800 343 3.2506802979253 20.232034992945 5024.5353088459 82901.002422501
+346	19181333 11042 36239 36581 1458 1800 343 -4.5 2.4278286128608 -3.967639682777 907.02605229529
+347	19192375 10031 36239 36581 1458 1800 343 0.973 13.077214726764 1118.2691931961 5555.4177297371
+348	19202406 11141 36239 36581 1458 1800 343 -4.5 2.2834120282019 2.3730736706231 515.39101820387
+349	19213547 10216 36239 36581 1458 1800 343 0.973 11.383430973711 913.55838246356 3639.6804510703
+350	19223763 11025 36239 36581 1458 1800 343 -4.5 2.2739013267961 1.5709289015004 1127.2531173943
+351	19234788 9940 36239 36581 1458 1800 343 0.93907652110897 19.458844802097 1658.3657423368 12628.45819524
+352	19244728 11011 36239 36581 1458 1800 343 -4.5 2.3905546365725 0.077825040926689 986.5552864111
+353	19255739 10046 36239 36581 1458 1800 343 0.973 13.791246847882 1303.5081628518 7551.7061279236
+354	19265785 11056 36239 36581 1458 1800 343 -4.5 2.2977028900385 -2.8410075435023 833.12997552372
+355	19276841 10024 36239 36581 1458 1800 343 0.9161101439279 9.3475782061726 1032.5819209936 4863.8674727692
+356	19286865 11016 36239 36581 1458 1800 343 -4.5 2.2689532366558 8.7630099401563 799.21400976009
+357	19297881 10062 36239 36581 1458 1800 343 0.973 15.026702426958 1284.946663011 7223.6379446178
+358	19307943 11166 36239 36581 1458 1800 343 -4.5 2.3161088030273 11.75301403165 741.98848862834
+359	19319109 10072 36239 36581 1458 1800 343 0.78794222378862 12.88573827042 1165.7925851103 6267.6327877026
+
